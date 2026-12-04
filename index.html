@@ -1,388 +1,1629 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+  <head>
+    <meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>aina. | Nur Aina Nabiha – TM2213 e-Portfolio</title>
-<meta name="description" content="Personal e-Portfolio of Nur Aina Nabiha binti Muhd Hisham (A212411) for TM2213 Mobile Application Programming, UKM. Featuring StayMate.">
-<meta name="theme-color" content="#F8F6ED">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<meta content="Personal e-Portfolio of Nur Aina Nabiha binti Muhd Hisham (A212411) for TM2213 Mobile Application Programming, UKM. Featuring StayMate." name="description"/>
+<meta content="#F8F6ED" name="theme-color"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet"/>
+    <script>document.documentElement.classList.add('js')</script>
+    <style>
+    /* ===== DESIGN TOKENS ===== */
+    :root {
+      --cream: #F8F6ED;
+      --butter: #E9D47D;
+      --dusty: #DCE6F4;
+      --white: #fff;
+      --blue: #365A98;
+      --ink: #292D38;
+      --muted: #626775;
+      --slate: #303B50;
+      --orange: #FD9D24;
+      --serif: "Playfair Display",Georgia,"Times New Roman",serif;
+      --sans: "DM Sans",system-ui,"Segoe UI",Arial,sans-serif;
+      --r: 16px;
+      --rl: 24px;
+      --sh: 0 2px 4px rgba(41,45,56,.05),0 10px 28px rgba(41,45,56,.09);
+      --shh: 0 4px 8px rgba(41,45,56,.06),0 18px 40px rgba(41,45,56,.14);
+    }
 
-  <script>document.documentElement.classList.add('js')</script>
-  
-<style>
-/* ===== DESIGN TOKENS ===== */
-:root{--cream:#F8F6ED;--butter:#E9D47D;--dusty:#DCE6F4;--white:#fff;--blue:#365A98;--ink:#292D38;--muted:#626775;--slate:#303B50;--orange:#FD9D24;
---serif:"Playfair Display",Georgia,"Times New Roman",serif;--sans:"DM Sans",system-ui,"Segoe UI",Arial,sans-serif;
---r:16px;--rl:24px;--sh:0 2px 4px rgba(41,45,56,.05),0 10px 28px rgba(41,45,56,.09);--shh:0 4px 8px rgba(41,45,56,.06),0 18px 40px rgba(41,45,56,.14)}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;font:400 1rem/1.7 var(--sans);background:var(--cream);color:var(--ink)}
-img,svg{max-width:100%}
-a{color:var(--blue)}
-.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-section{padding:clamp(56px,9vw,100px) 0}
-h1,h2,h3{font-weight:500;margin:0}
-h1,h2{font-family:var(--serif);line-height:1.12}
-h2{font-size:clamp(2.2rem,5vw,3rem);margin-bottom:12px}
-h3{font-size:1.3rem;line-height:1.3;font-weight:600}
-p{margin:0 0 14px}
-.lead{max-width:60ch;color:var(--muted);margin-bottom:36px}
-.sec{font-size:.8rem;color:var(--blue);font-weight:600;letter-spacing:.06em;margin-bottom:10px}
-.lbl{display:inline-block;background:var(--butter);color:var(--ink);font-size:.8rem;font-weight:600;padding:4px 12px;border-radius:999px;margin-bottom:16px}
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:12px 24px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-3px);box-shadow:var(--sh)}
-.btn.ghost{background:transparent;color:var(--ink)}
-.btn.off{background:transparent;color:var(--muted);border:1.5px dashed var(--muted);cursor:not-allowed}.btn.off:hover{transform:none;box-shadow:none}
-.lnk{color:var(--blue);font-weight:600;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .25s}
-.lnk:hover{background-size:100% 1.5px}
-a:focus-visible,button:focus-visible,.shots:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;z-index:300}.skip:focus{left:8px}
-/* nav */
-nav{position:sticky;top:0;z-index:100;background:rgba(248,246,237,.94);border-bottom:1px solid rgba(41,45,56,.1)}
-.ni{display:flex;align-items:center;justify-content:space-between;min-height:62px;flex-wrap:wrap}
-.brand{font:600 1.55rem var(--serif);text-decoration:none;color:var(--ink)}.brand i{color:var(--blue);font-style:normal}
-#mn{display:flex;gap:4px;list-style:none;margin:0;padding:0}
-#mn a{display:block;padding:6px 14px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:.93rem;font-weight:500;transition:background .25s,color .25s}
-#mn a:hover,#mn a.on{background:var(--dusty);color:var(--ink)}
-#nb{display:none;background:none;border:1.5px solid var(--ink);color:var(--ink);padding:6px 16px;border-radius:999px;font:500 .9rem var(--sans);cursor:pointer}
-@media(max-width:760px){#nb{display:block}#mn{display:none;width:100%;flex-direction:column;padding:6px 0 12px}#mn.open{display:flex}#mn a{padding:12px 14px}}
-/* hero */
-.hero{padding-top:clamp(48px,8vw,96px);padding-bottom:36px}
-.hero h1{font-size:clamp(2.8rem,8vw,5rem);letter-spacing:-.02em;margin-bottom:20px}
-.hero h1 em{display:block;color:var(--blue);font-weight:400}
-.hero h1 em span{background:linear-gradient(transparent 66%,var(--butter) 66%,var(--butter) 90%,transparent 90%)}
-.hero p.d{max-width:58ch;font-size:1.1rem;color:var(--muted)}
-.facts{display:grid;grid-template-columns:auto 1fr;gap:2px 18px;margin:22px 0 28px;font-size:.93rem;max-width:560px}
-.facts dt{color:var(--muted)}.facts dd{margin:0;font-weight:500}
-.acts{display:flex;gap:12px;flex-wrap:wrap}
-/* feature cards */
-.feat{display:grid;grid-template-columns:1.15fr .85fr;gap:24px}
-.fc{position:relative;border-radius:var(--rl);padding:34px;box-shadow:var(--sh);overflow:hidden;transition:transform .25s,box-shadow .25s}
-.fc:hover{transform:translateY(-5px);box-shadow:var(--shh)}
-.fc.y{background:var(--butter)}.fc.w{background:var(--white)}
-.fc h2{font-size:clamp(2rem,4vw,2.8rem);margin:0 0 4px}
-.fc h2 a{color:inherit;text-decoration:none}.fc h2 a::after{content:"";position:absolute;inset:0;z-index:2}
-.fc .tg{font:italic 400 1.2rem var(--serif);margin-bottom:8px}
-.fc .go{position:absolute;top:26px;right:26px;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;transition:transform .25s}
-.fc:hover .go{transform:translate(3px,-3px)}
-.ph2{display:flex;justify-content:center;align-items:flex-start;height:300px;margin-top:22px}
-.ph2 .fr{width:min(38%,165px);flex:none;transition:transform .35s}
-.ph2 .fr:first-child{transform:rotate(-6deg)}.ph2 .fr+.fr{transform:rotate(5deg);margin-left:-26px;margin-top:22px}
-.fc:hover .ph2 .fr:first-child{transform:rotate(-7deg) translateY(-6px)}.fc:hover .ph2 .fr+.fr{transform:rotate(6deg) translateY(-6px)}
-.viz{background:var(--dusty);border-radius:var(--r);margin-top:22px;display:grid;place-items:center;padding:12px}
-@media(max-width:900px){.feat{grid-template-columns:1fr}}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
-.st{border-radius:var(--r);padding:20px 24px;box-shadow:var(--sh)}
-.st b{display:block;font:500 3.2rem/1 var(--serif)}.st span{color:var(--muted);font-size:.92rem}
-.st:nth-child(1){background:var(--dusty)}.st:nth-child(2){background:var(--white)}.st:nth-child(3){background:var(--butter)}.st:nth-child(3) span{color:var(--ink)}
-@media(max-width:560px){.stats{grid-template-columns:1fr}}
-/* phone frame */
-.fr{position:relative;aspect-ratio:9/19.5;border:6px solid #1d212b;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 12px 28px rgba(41,45,56,.28)}
-.fr img{width:100%;height:100%;object-fit:contain;display:block}
-.fr button{display:block;width:100%;height:100%;padding:0;border:0;background:none;cursor:zoom-in}
-.ph{display:none;position:absolute;inset:0;place-items:center;text-align:center;padding:8px;font:500 .72rem var(--sans);color:var(--blue);background:repeating-linear-gradient(45deg,var(--dusty),var(--dusty) 8px,#EAF0F9 8px,#EAF0F9 16px)}
-.miss .ph{display:grid}.miss img{visibility:hidden}
-/* labs */
-.labs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.lab{background:var(--white);border-radius:var(--r);box-shadow:var(--sh);padding:24px;display:flex;flex-direction:column;gap:12px;border-top:6px solid var(--butter);transition:transform .25s,box-shadow .25s}
-.lab:nth-child(even){border-top-color:#B9CBE6}
-.lab:hover{transform:translateY(-5px);box-shadow:var(--shh)}
-.lab .n{font:500 2.6rem/1 var(--serif);color:var(--blue)}
-.lab p{margin:0;font-size:.95rem}
-.vsr{aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--dusty);display:grid;place-items:center;text-align:center;color:var(--blue);font-size:.88rem;font-weight:500}
-.vsr iframe{width:100%;height:100%;border:0;display:block}
-.vsr svg{display:block;margin:0 auto 4px}
-.rf{background:var(--cream);border-radius:12px;padding:12px 16px;font-size:.92rem;color:var(--muted)}
-.rf b{display:block;color:var(--blue);font-size:.75rem;letter-spacing:.06em;margin-bottom:2px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0}
-.tags li{font-size:.78rem;font-weight:500;background:var(--dusty);color:var(--ink);padding:3px 11px;border-radius:999px}
-.y .tags li,.tags.b li{background:var(--butter)}
-@media(max-width:1000px){.labs{grid-template-columns:repeat(2,1fr)}}@media(max-width:640px){.labs{grid-template-columns:1fr}}
-/* projects */
-.show{display:grid;grid-template-columns:.9fr 1.1fr;border-radius:var(--rl);overflow:hidden;box-shadow:var(--sh);margin-bottom:56px}
-.show .vis{background:var(--butter);padding:36px 24px 0;display:flex;justify-content:center;align-items:flex-start;overflow:hidden;min-height:420px}
-.show .vis .fr{width:min(36%,170px);flex:none}.show .vis .fr:first-child{transform:rotate(-5deg)}.show .vis .fr:nth-child(2){margin:28px -24px 0;z-index:2}.show .vis .fr:nth-child(3){transform:rotate(5deg)}
-.show .body{background:var(--white);padding:34px;display:flex;flex-direction:column;gap:14px}
-.show.b .vis{background:var(--dusty);align-items:center;min-height:240px}.show.b .vis p{font:italic 400 1.5rem var(--serif);color:var(--blue);text-align:center;margin:0}
-.show h3{font:500 2rem var(--serif)}.sub{color:var(--blue);font-weight:500;margin:0}
-.show ul.f{margin:0;padding-left:18px;columns:2;font-size:.93rem}.show .body p{margin:0}
-@media(max-width:900px){.show{grid-template-columns:1fr}.show ul.f{columns:1}}
-.gh{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:8px}
-.gc button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--ink);background:var(--white);color:var(--ink);font-size:1.2rem;cursor:pointer;margin-left:8px;transition:background .2s}.gc button:hover{background:var(--butter)}
-.shots{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:16px 6px 28px;-webkit-overflow-scrolling:touch}
-.shots figure{margin:0;flex:0 0 200px;scroll-snap-align:start}
-.shots figcaption{text-align:center;font-size:.88rem;font-weight:500;margin-top:12px}
-dialog{border:0;border-radius:var(--rl);background:var(--cream);color:var(--ink);padding:18px;max-width:94vw;box-shadow:var(--shh)}
-dialog[open]{display:flex;align-items:center;gap:10px}
-dialog::backdrop{background:rgba(41,45,56,.72)}
-dialog figure{margin:0;text-align:center}dialog img{display:block;max-height:78vh;max-width:min(70vw,380px);margin:auto;border-radius:12px}
-dialog button{flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:var(--white);font-size:1.2rem;cursor:pointer}
-#lx{position:absolute;top:8px;right:8px}
-.sdg{display:grid;grid-template-columns:auto 1fr;gap:32px;background:var(--white);border:2px solid var(--orange);border-radius:var(--rl);padding:32px;margin-bottom:56px;align-items:start}
-.sdg svg{width:112px;height:112px;border-radius:12px}
-.sdg h3{font:500 2rem var(--serif);margin-bottom:6px}.sdg .k{font-weight:600;margin-bottom:10px}
-.sdg ul{margin:12px 0 0;padding-left:18px;columns:2;font-size:.93rem}
-@media(max-width:760px){.sdg{grid-template-columns:1fr}.sdg ul{columns:1}}
-/* reflection / skills */
-.ref{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
-.ref blockquote{font:italic 400 clamp(1.6rem,3.2vw,2.3rem)/1.3 var(--serif);margin:24px 0 0;padding:18px 0 0;border-top:6px solid var(--butter);color:var(--blue)}
-@media(max-width:860px){.ref{grid-template-columns:1fr;gap:20px}}
-.sk{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.sc{border-radius:var(--r);padding:24px;box-shadow:var(--sh)}.sc h3{margin-bottom:12px;font-size:1.15rem}
-.sc:nth-child(1){background:var(--dusty)}.sc:nth-child(2){background:var(--butter)}.sc:nth-child(3){background:var(--white)}.sc:nth-child(4){background:var(--cream);border:1.5px solid rgba(41,45,56,.15)}.sc:nth-child(5){background:var(--dusty)}
-.sc .tags li{background:rgba(255,255,255,.75)}
-@media(max-width:900px){.sk{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.sk{grid-template-columns:1fr}}
-.res{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;list-style:none;padding:0;margin:0 0 32px}
-.res a{display:flex;justify-content:space-between;gap:14px;align-items:center;background:var(--white);border-radius:var(--r);padding:16px 20px;text-decoration:none;color:var(--ink);box-shadow:var(--sh);transition:transform .25s}
-.res a:hover{transform:translateY(-4px)}.res b{display:block}.res span{color:var(--muted);font-size:.9rem}
-@media(max-width:700px){.res{grid-template-columns:1fr}}
-.ai{background:var(--butter);border-radius:var(--r);padding:20px 24px;max-width:80ch}.ai p{margin:6px 0 0}
-footer{background:var(--slate);color:#E7EAF0;padding:72px 0 40px}
-footer .big{font:italic 400 clamp(2.2rem,6vw,4rem)/1.15 var(--serif);color:#fff;margin:0 0 36px}
-.ft{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:end}.ft p{margin:2px 0;color:#C9D0DC}
-footer a{color:var(--butter)}
-/* entrance */
-.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.js .rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.js .rv{opacity:1;transform:none}}
-</style>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<nav aria-label="Main navigation"><div class="wrap ni">
-  <a class="brand" href="#home">aina<i>.</i></a>
-  <button id="nb" aria-expanded="false" aria-controls="mn">Menu</button>
-  <ul id="mn"><li><a href="#home">Home</a></li><li><a href="#labs">Labs</a></li><li><a href="#projects">Projects</a></li><li><a href="#reflection">Reflection</a></li><li><a href="#skills">Skills</a></li><li><a href="#resources">Resources</a></li></ul>
-</div></nav>
+    * {
+      box-sizing: border-box;
+    }
 
-<main id="main">
-<section id="home" style="padding-bottom:0"><div class="wrap">
-  <div class="hero">
-    <span class="lbl">TM2213 · Mobile Application Programming</span>
-    <h1>Hello, I’m Aina.<em><span>Learning through building.</span></em></h1>
-    <p class="d">Computer Science student at Universiti Kebangsaan Malaysia, exploring mobile application design and development through practical work, creative problem-solving, and continuous learning.</p>
-    <!-- EDIT: personal information -->
-    <dl class="facts"><dt>Name</dt><dd>Nur Aina Nabiha binti Muhd Hisham</dd><dt>Matric</dt><dd>A212411</dd><dt>Programme</dt><dd>Computer Science (Software Technology)</dd><dt>University</dt><dd>Universiti Kebangsaan Malaysia (UKM)</dd><dt>Instructor</dt><dd>Dr Norizal</dd></dl>
-    <div class="acts"><a class="btn" href="#labs">Explore my work</a><a class="btn ghost off" data-gp aria-disabled="true">GitHub · coming soon</a></div>
-  </div>
-  <div class="feat">
-    <article class="fc y rv">
-      <span class="go" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
-      <span class="lbl" style="background:rgba(255,255,255,.55)">Featured project</span>
-      <h2><a href="#projects">StayMate.</a></h2><p class="tg">Find a place. Feel at home.</p>
-      <p style="margin:0">Student rental discovery and shared housing management.</p>
-      <p style="margin:12px 0 0;font-weight:600">Explore project →</p>
-      <div class="ph2">
-        <div class="fr"><img class="im" src="images/home.png" alt="StayMate Home screen with search bar and rental listings" loading="lazy"><span class="ph">images/home.png</span></div>
-        <div class="fr"><img class="im" src="images/rental-details.png" alt="StayMate Rental Details screen with price and room availability" loading="lazy"><span class="ph">images/rental-details.png</span></div>
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
+
+    body {
+      margin: 0;
+      font: 400 1rem/1.7 var(--sans);
+      background: var(--cream);
+      color: var(--ink);
+    }
+
+    img,svg {
+      max-width: 100%;
+    }
+
+    a {
+      color: var(--blue);
+    }
+
+    .wrap {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    section {
+      padding: clamp(56px,9vw,100px) 0;
+    }
+
+    h1,h2,h3 {
+      font-weight: 500;
+      margin: 0;
+    }
+
+    h1,h2 {
+      font-family: var(--serif);
+      line-height: 1.12;
+    }
+
+    h2 {
+      font-size: clamp(2.2rem,5vw,3rem);
+      margin-bottom: 12px;
+    }
+
+    h3 {
+      font-size: 1.3rem;
+      line-height: 1.3;
+      font-weight: 600;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    .lead {
+      max-width: 60ch;
+      color: var(--muted);
+      margin-bottom: 36px;
+    }
+
+    .sec {
+      font-size: .8rem;
+      color: var(--blue);
+      font-weight: 600;
+      letter-spacing: .06em;
+      margin-bottom: 10px;
+    }
+
+    .lbl {
+      display: inline-block;
+      background: var(--butter);
+      color: var(--ink);
+      font-size: .8rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--ink);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 12px 24px;
+      border-radius: 999px;
+      border: 1.5px solid var(--ink);
+      transition: transform .2s,box-shadow .2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--sh);
+    }
+
+    .btn.ghost {
+      background: transparent;
+      color: var(--ink);
+    }
+
+    .btn.off {
+      background: transparent;
+      color: var(--muted);
+      border: 1.5px dashed var(--muted);
+      cursor: not-allowed;
+    }
+
+    .btn.off:hover {
+      transform: none;
+      box-shadow: none;
+    }
+
+    .lnk {
+      color: var(--blue);
+      font-weight: 600;
+      text-decoration: none;
+      background: linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;
+      transition: background-size .25s;
+    }
+
+    .lnk:hover {
+      background-size: 100% 1.5px;
+    }
+
+    a:focus-visible,button:focus-visible,.shots:focus-visible {
+      outline: 3px solid var(--blue);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+
+    .skip {
+      position: absolute;
+      left: -999px;
+      top: 8px;
+      background: var(--ink);
+      color: #fff;
+      padding: 8px 14px;
+      z-index: 300;
+    }
+
+    .skip:focus {
+      left: 8px;
+    }
+
+
+    /* nav */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(248,246,237,.94);
+      border-bottom: 1px solid rgba(41,45,56,.1);
+    }
+
+    .ni {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 62px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font: 600 1.55rem var(--serif);
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .brand i {
+      color: var(--blue);
+      font-style: normal;
+    }
+
+    #mn {
+      display: flex;
+      gap: 4px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    #mn a {
+      display: block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: .93rem;
+      font-weight: 500;
+      transition: background .25s,color .25s;
+    }
+
+    #mn a:hover,#mn a.on {
+      background: var(--dusty);
+      color: var(--ink);
+    }
+
+    #nb {
+      display: none;
+      background: none;
+      border: 1.5px solid var(--ink);
+      color: var(--ink);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font: 500 .9rem var(--sans);
+      cursor: pointer;
+    }
+
+    @media (max-width:760px) {
+      #nb {
+        display: block;
+      }
+
+      #mn {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        padding: 6px 0 12px;
+      }
+
+      #mn.open {
+        display: flex;
+      }
+
+      #mn a {
+        padding: 12px 14px;
+      }
+    }
+
+    /* hero */
+    .hero {
+      padding-top: clamp(48px,8vw,96px);
+      padding-bottom: 36px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.8rem,8vw,5rem);
+      letter-spacing: -.02em;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 em {
+      display: block;
+      color: var(--blue);
+      font-weight: 400;
+    }
+
+    .hero h1 em span {
+      background: linear-gradient(transparent 66%,var(--butter) 66%,var(--butter) 90%,transparent 90%);
+    }
+
+    .hero p.d {
+      max-width: 58ch;
+      font-size: 1.1rem;
+      color: var(--muted);
+    }
+
+    .facts {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 2px 18px;
+      margin: 22px 0 28px;
+      font-size: .93rem;
+      max-width: 560px;
+    }
+
+    .facts dt {
+      color: var(--muted);
+    }
+
+    .facts dd {
+      margin: 0;
+      font-weight: 500;
+    }
+
+    .acts {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+
+    /* feature cards */
+    .feat {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 24px;
+    }
+
+    .fc {
+      position: relative;
+      border-radius: var(--rl);
+      padding: 34px;
+      box-shadow: var(--sh);
+      overflow: hidden;
+      transition: transform .25s,box-shadow .25s;
+    }
+
+    .fc:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shh);
+    }
+
+    .fc.y {
+      background: var(--butter);
+    }
+
+    .fc.w {
+      background: var(--white);
+    }
+
+    .fc h2 {
+      font-size: clamp(2rem,4vw,2.8rem);
+      margin: 0 0 4px;
+    }
+
+    .fc h2 a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .fc h2 a::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+    }
+
+    .fc .tg {
+      font: italic 400 1.2rem var(--serif);
+      margin-bottom: 8px;
+    }
+
+    .fc .go {
+      position: absolute;
+      top: 26px;
+      right: 26px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--ink);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      transition: transform .25s;
+    }
+
+    .fc:hover .go {
+      transform: translate(3px,-3px);
+    }
+
+    .ph2 {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      height: 300px;
+      margin-top: 22px;
+    }
+
+    .ph2 .fr {
+      width: min(38%,165px);
+      flex: none;
+      transition: transform .35s;
+    }
+
+    .ph2 .fr:first-child {
+      transform: rotate(-6deg);
+    }
+
+    .ph2 .fr+.fr {
+      transform: rotate(5deg);
+      margin-left: -26px;
+      margin-top: 22px;
+    }
+
+    .fc:hover .ph2 .fr:first-child {
+      transform: rotate(-7deg) translateY(-6px);
+    }
+
+    .fc:hover .ph2 .fr+.fr {
+      transform: rotate(6deg) translateY(-6px);
+    }
+
+    .viz {
+      background: var(--dusty);
+      border-radius: var(--r);
+      margin-top: 22px;
+      display: grid;
+      place-items: center;
+      padding: 12px;
+    }
+
+    @media (max-width:900px) {
+      .feat {
+        grid-template-columns: 1fr;
+      }
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .st {
+      border-radius: var(--r);
+      padding: 20px 24px;
+      box-shadow: var(--sh);
+    }
+
+    .st b {
+      display: block;
+      font: 500 3.2rem/1 var(--serif);
+    }
+
+    .st span {
+      color: var(--muted);
+      font-size: .92rem;
+    }
+
+    .st:nth-child(1) {
+      background: var(--dusty);
+    }
+
+    .st:nth-child(2) {
+      background: var(--white);
+    }
+
+    .st:nth-child(3) {
+      background: var(--butter);
+    }
+
+    .st:nth-child(3) span {
+      color: var(--ink);
+    }
+
+    @media (max-width:560px) {
+      .stats {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* phone frame */
+    .fr {
+      position: relative;
+      aspect-ratio: 9/19.5;
+      border: 6px solid #1d212b;
+      border-radius: 24px;
+      overflow: hidden;
+      background: #fff;
+      box-shadow: 0 12px 28px rgba(41,45,56,.28);
+    }
+
+    .fr img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .fr button {
+      display: block;
+      width: 100%;
+      height: 100%;
+      padding: 0;
+      border: 0;
+      background: none;
+      cursor: zoom-in;
+    }
+
+    .ph {
+      display: none;
+      position: absolute;
+      inset: 0;
+      place-items: center;
+      text-align: center;
+      padding: 8px;
+      font: 500 .72rem var(--sans);
+      color: var(--blue);
+      background: repeating-linear-gradient(45deg,var(--dusty),var(--dusty) 8px,#EAF0F9 8px,#EAF0F9 16px);
+    }
+
+    .miss .ph {
+      display: grid;
+    }
+
+    .miss img {
+      visibility: hidden;
+    }
+
+
+    /* labs */
+    .labs {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 22px;
+    }
+
+    .lab {
+      background: var(--white);
+      border-radius: var(--r);
+      box-shadow: var(--sh);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      border-top: 6px solid var(--butter);
+      transition: transform .25s,box-shadow .25s;
+    }
+
+    .lab:nth-child(even) {
+      border-top-color: #B9CBE6;
+    }
+
+    .lab:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shh);
+    }
+
+    .lab .n {
+      font: 500 2.6rem/1 var(--serif);
+      color: var(--blue);
+    }
+
+    .lab p {
+      margin: 0;
+      font-size: .95rem;
+    }
+
+    .vsr {
+      aspect-ratio: 16/9;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--dusty);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      color: var(--blue);
+      font-size: .88rem;
+      font-weight: 500;
+    }
+
+    .vsr iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .vsr svg {
+      display: block;
+      margin: 0 auto 4px;
+    }
+
+    .rf {
+      background: var(--cream);
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: .92rem;
+      color: var(--muted);
+    }
+
+    .rf b {
+      display: block;
+      color: var(--blue);
+      font-size: .75rem;
+      letter-spacing: .06em;
+      margin-bottom: 2px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .tags li {
+      font-size: .78rem;
+      font-weight: 500;
+      background: var(--dusty);
+      color: var(--ink);
+      padding: 3px 11px;
+      border-radius: 999px;
+    }
+
+    .y .tags li,.tags.b li {
+      background: var(--butter);
+    }
+
+    @media (max-width:1000px) {
+      .labs {
+        grid-template-columns: repeat(2,1fr);
+      }
+    }
+    @media (max-width:640px) {
+      .labs {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* projects */
+    .show {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      border-radius: var(--rl);
+      overflow: hidden;
+      box-shadow: var(--sh);
+      margin-bottom: 56px;
+    }
+
+    .show .vis {
+      background: var(--butter);
+      padding: 36px 24px 0;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      overflow: hidden;
+      min-height: 420px;
+    }
+
+    .show .vis .fr {
+      width: min(36%,170px);
+      flex: none;
+    }
+
+    .show .vis .fr:first-child {
+      transform: rotate(-5deg);
+    }
+
+    .show .vis .fr:nth-child(2) {
+      margin: 28px -24px 0;
+      z-index: 2;
+    }
+
+    .show .vis .fr:nth-child(3) {
+      transform: rotate(5deg);
+    }
+
+    .show .body {
+      background: var(--white);
+      padding: 34px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .show.b .vis {
+      background: var(--dusty);
+      align-items: center;
+      min-height: 240px;
+    }
+
+    .show.b .vis p {
+      font: italic 400 1.5rem var(--serif);
+      color: var(--blue);
+      text-align: center;
+      margin: 0;
+    }
+
+    .show h3 {
+      font: 500 2rem var(--serif);
+    }
+
+    .sub {
+      color: var(--blue);
+      font-weight: 500;
+      margin: 0;
+    }
+
+    .show ul.f {
+      margin: 0;
+      padding-left: 18px;
+      columns: 2;
+      font-size: .93rem;
+    }
+
+    .show .body p {
+      margin: 0;
+    }
+
+    @media (max-width:900px) {
+      .show {
+        grid-template-columns: 1fr;
+      }
+
+      .show ul.f {
+        columns: 1;
+      }
+    }
+    .gh {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .gc button {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 1.5px solid var(--ink);
+      background: var(--white);
+      color: var(--ink);
+      font-size: 1.2rem;
+      cursor: pointer;
+      margin-left: 8px;
+      transition: background .2s;
+    }
+
+    .gc button:hover {
+      background: var(--butter);
+    }
+
+    .shots {
+      display: flex;
+      gap: 26px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding: 16px 6px 28px;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .shots figure {
+      margin: 0;
+      flex: 0 0 200px;
+      scroll-snap-align: start;
+    }
+
+    .shots figcaption {
+      text-align: center;
+      font-size: .88rem;
+      font-weight: 500;
+      margin-top: 12px;
+    }
+
+    dialog {
+      border: 0;
+      border-radius: var(--rl);
+      background: var(--cream);
+      color: var(--ink);
+      padding: 18px;
+      max-width: 94vw;
+      box-shadow: var(--shh);
+    }
+
+    dialog[open] {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    dialog::backdrop {
+      background: rgba(41,45,56,.72);
+    }
+
+    dialog figure {
+      margin: 0;
+      text-align: center;
+    }
+
+    dialog img {
+      display: block;
+      max-height: 78vh;
+      max-width: min(70vw,380px);
+      margin: auto;
+      border-radius: 12px;
+    }
+
+    dialog button {
+      flex: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1.5px solid var(--ink);
+      background: var(--white);
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    #lx {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+    }
+
+    .sdg {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 32px;
+      background: var(--white);
+      border: 2px solid var(--orange);
+      border-radius: var(--rl);
+      padding: 32px;
+      margin-bottom: 56px;
+      align-items: start;
+    }
+
+    .sdg svg {
+      width: 112px;
+      height: 112px;
+      border-radius: 12px;
+    }
+
+    .sdg h3 {
+      font: 500 2rem var(--serif);
+      margin-bottom: 6px;
+    }
+
+    .sdg .k {
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .sdg ul {
+      margin: 12px 0 0;
+      padding-left: 18px;
+      columns: 2;
+      font-size: .93rem;
+    }
+
+    @media (max-width:760px) {
+      .sdg {
+        grid-template-columns: 1fr;
+      }
+
+      .sdg ul {
+        columns: 1;
+      }
+    }
+
+    /* reflection / skills */
+    .ref {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .ref blockquote {
+      font: italic 400 clamp(1.6rem,3.2vw,2.3rem)/1.3 var(--serif);
+      margin: 24px 0 0;
+      padding: 18px 0 0;
+      border-top: 6px solid var(--butter);
+      color: var(--blue);
+    }
+
+    @media (max-width:860px) {
+      .ref {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+    }
+    .sk {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 20px;
+    }
+
+    .sc {
+      border-radius: var(--r);
+      padding: 24px;
+      box-shadow: var(--sh);
+    }
+
+    .sc h3 {
+      margin-bottom: 12px;
+      font-size: 1.15rem;
+    }
+
+    .sc:nth-child(1) {
+      background: var(--dusty);
+    }
+
+    .sc:nth-child(2) {
+      background: var(--butter);
+    }
+
+    .sc:nth-child(3) {
+      background: var(--white);
+    }
+
+    .sc:nth-child(4) {
+      background: var(--cream);
+      border: 1.5px solid rgba(41,45,56,.15);
+    }
+
+    .sc:nth-child(5) {
+      background: var(--dusty);
+    }
+
+    .sc .tags li {
+      background: rgba(255,255,255,.75);
+    }
+
+    @media (max-width:900px) {
+      .sk {
+        grid-template-columns: repeat(2,1fr);
+      }
+    }
+    @media (max-width:600px) {
+      .sk {
+        grid-template-columns: 1fr;
+      }
+    }
+    .res {
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 14px;
+      list-style: none;
+      padding: 0;
+      margin: 0 0 32px;
+    }
+
+    .res a {
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      align-items: center;
+      background: var(--white);
+      border-radius: var(--r);
+      padding: 16px 20px;
+      text-decoration: none;
+      color: var(--ink);
+      box-shadow: var(--sh);
+      transition: transform .25s;
+    }
+
+    .res a:hover {
+      transform: translateY(-4px);
+    }
+
+    .res b {
+      display: block;
+    }
+
+    .res span {
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    @media (max-width:700px) {
+      .res {
+        grid-template-columns: 1fr;
+      }
+    }
+    .ai {
+      background: var(--butter);
+      border-radius: var(--r);
+      padding: 20px 24px;
+      max-width: 80ch;
+    }
+
+    .ai p {
+      margin: 6px 0 0;
+    }
+
+    footer {
+      background: var(--slate);
+      color: #E7EAF0;
+      padding: 72px 0 40px;
+    }
+
+    footer .big {
+      font: italic 400 clamp(2.2rem,6vw,4rem)/1.15 var(--serif);
+      color: #fff;
+      margin: 0 0 36px;
+    }
+
+    .ft {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      align-items: end;
+    }
+
+    .ft p {
+      margin: 2px 0;
+      color: #C9D0DC;
+    }
+
+    footer a {
+      color: var(--butter);
+    }
+
+
+    /* entrance */
+    .js .rv {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity .6s,transform .6s;
+    }
+
+    .js .rv.in {
+      opacity: 1;
+      transform: none;
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      * {
+        transition: none !important;
+        animation: none !important;
+      }
+
+      .js .rv {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <nav aria-label="Main navigation">
+      <div class="wrap ni">
+        <a class="brand" href="#home">aina<i>.</i></a>
+<button aria-controls="mn" aria-expanded="false" id="nb">Menu</button>
+        <ul id="mn">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#labs">Labs</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#reflection">Reflection</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#resources">Resources</a></li>
+        </ul>
       </div>
-    </article>
-    <article class="fc w rv">
-      <span class="go" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
-      <span class="lbl" style="background:var(--dusty)">Coursework</span>
-      <h2><a href="#labs">Lab Activities.</a></h2>
-      <p style="margin:0">Five practical labs in Android application development.</p>
-      <p style="margin:12px 0 0;font-weight:600">Explore labs →</p>
-      <div class="viz"><svg viewBox="0 0 300 170" width="300" role="img" aria-label="Illustration of a code editor window next to a small phone outline">
-        <rect x="14" y="14" width="190" height="142" rx="10" fill="#fff"/><rect x="14" y="14" width="190" height="24" rx="10" fill="#365A98"/><circle cx="30" cy="26" r="4" fill="#E9D47D"/><circle cx="44" cy="26" r="4" fill="#DCE6F4"/><circle cx="58" cy="26" r="4" fill="#fff"/>
-        <g stroke-width="6" stroke-linecap="round"><path d="M30 58h60" stroke="#365A98"/><path d="M42 74h100" stroke="#E9D47D"/><path d="M42 90h70" stroke="#DCE6F4"/><path d="M42 106h90" stroke="#E9D47D"/><path d="M30 122h40" stroke="#365A98"/></g>
-        <rect x="222" y="30" width="64" height="124" rx="12" fill="#292D38"/><rect x="228" y="40" width="52" height="104" rx="6" fill="#fff"/><rect x="233" y="48" width="42" height="26" rx="4" fill="#E9D47D"/><rect x="233" y="80" width="42" height="26" rx="4" fill="#DCE6F4"/><rect x="233" y="112" width="42" height="26" rx="4" fill="#E9D47D"/>
-      </svg></div>
-    </article>
-  </div>
-  <div class="stats rv"><div class="st"><b>05</b><span>Lab activities</span></div><div class="st"><b>02</b><span>Projects</span></div><div class="st"><b>11</b><span>SDG focus</span></div></div>
-</div></section>
+    </nav>
+    <main id="main">
+      <!-- HOME / HERO AND FEATURED CARDS -->
+      <section id="home" style="padding-bottom:0">
+        <div class="wrap">
+          <div class="hero">
+            <span class="lbl">TM2213 · Mobile Application Programming</span>
+            <h1>Hello, I’m Aina.<em><span>Learning through building.</span></em></h1>
+            <p class="d">Computer Science student at Universiti Kebangsaan Malaysia, exploring mobile application design and development through practical work, creative problem-solving, and continuous learning.</p>
+            <!-- EDIT: personal information -->
+            <dl class="facts">
+              <dt>Name</dt>
+              <dd>Nur Aina Nabiha binti Muhd Hisham</dd>
+              <dt>Matric</dt>
+              <dd>A212411</dd>
+              <dt>Programme</dt>
+              <dd>Computer Science (Software Technology)</dd>
+              <dt>University</dt>
+              <dd>Universiti Kebangsaan Malaysia (UKM)</dd>
+              <dt>Instructor</dt>
+              <dd>Dr Norizal</dd>
+            </dl>
+            <div class="acts"><a class="btn" href="#labs">Explore my work</a><a aria-disabled="true" class="btn ghost off" data-gp="">GitHub · coming soon</a></div>
+          </div>
+          <div class="feat">
+            <article class="fc y rv">
+              <span aria-hidden="true" class="go"><svg fill="none" height="18" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24" width="18"><path d="M7 17L17 7M8 7h9v9"></path></svg></span>
+<span class="lbl" style="background:rgba(255,255,255,.55)">Featured project</span>
+              <h2><a href="#projects">StayMate.</a></h2>
+              <p class="tg">Find a place. Feel at home.</p>
+              <p style="margin:0">Student rental discovery and shared housing management.</p>
+              <p style="margin:12px 0 0;font-weight:600">Explore project →</p>
+              <div class="ph2">
+                <div class="fr"><img alt="StayMate Home screen with search bar and rental listings" class="im" loading="lazy" src="images/home.png"/><span class="ph">images/home.png</span></div>
+                <div class="fr"><img alt="StayMate Rental Details screen with price and room availability" class="im" loading="lazy" src="images/rental-details.png"/><span class="ph">images/rental-details.png</span></div>
+              </div>
+            </article>
+            <article class="fc w rv">
+              <span aria-hidden="true" class="go"><svg fill="none" height="18" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24" width="18"><path d="M7 17L17 7M8 7h9v9"></path></svg></span>
+<span class="lbl" style="background:var(--dusty)">Coursework</span>
+              <h2><a href="#labs">Lab Activities.</a></h2>
+              <p style="margin:0">Five practical labs in Android application development.</p>
+              <p style="margin:12px 0 0;font-weight:600">Explore labs →</p>
+              <div class="viz">
+                <svg aria-label="Illustration of a code editor window next to a small phone outline" role="img" viewbox="0 0 300 170" width="300">
+                  <rect fill="#fff" height="142" rx="10" width="190" x="14" y="14"></rect><rect fill="#365A98" height="24" rx="10" width="190" x="14" y="14"></rect><circle cx="30" cy="26" fill="#E9D47D" r="4"></circle><circle cx="44" cy="26" fill="#DCE6F4" r="4"></circle><circle cx="58" cy="26" fill="#fff" r="4"></circle>
+                  <g stroke-linecap="round" stroke-width="6"><path d="M30 58h60" stroke="#365A98"></path><path d="M42 74h100" stroke="#E9D47D"></path><path d="M42 90h70" stroke="#DCE6F4"></path><path d="M42 106h90" stroke="#E9D47D"></path><path d="M30 122h40" stroke="#365A98"></path></g>
+                  <rect fill="#292D38" height="124" rx="12" width="64" x="222" y="30"></rect><rect fill="#fff" height="104" rx="6" width="52" x="228" y="40"></rect><rect fill="#E9D47D" height="26" rx="4" width="42" x="233" y="48"></rect><rect fill="#DCE6F4" height="26" rx="4" width="42" x="233" y="80"></rect><rect fill="#E9D47D" height="26" rx="4" width="42" x="233" y="112"></rect>
+                </svg>
+              </div>
+            </article>
+          </div>
+          <div class="stats rv">
+            <div class="st"><b>05</b><span>Lab activities</span></div>
+            <div class="st"><b>02</b><span>Projects</span></div>
+            <div class="st"><b>11</b><span>SDG focus</span></div>
+          </div>
+        </div>
+      </section>
+      <!-- LAB ACTIVITIES / VIDEO SELF-REPORTS -->
+      <section id="labs">
+        <div class="wrap">
+          <p class="sec">01 / Coursework</p>
+          <h2>My learning journey.</h2>
+          <p class="lead">A collection of practical activities, video self-reports, and reflections documenting my progress in Android application development.</p>
+          <!-- EDIT: YouTube links go in portfolioConfig at the start of the script -->
+          <div class="labs">
+            <article class="lab rv">
+              <span class="n">01</span>
+              <h3>Lab 01 — UI Development</h3>
+              <p>Introduction to Android user interface development using Kotlin and Jetpack Compose, focusing on composable functions, layouts, and fundamental UI components.</p>
+              <div class="vsr" data-t="Lab 1 UI Development video" data-v="lab1"><span><svg aria-hidden="true" height="40" viewbox="0 0 40 40" width="40"><circle cx="20" cy="20" fill="none" r="19" stroke="currentColor" stroke-width="2"></circle><path d="M16 12l14 8-14 8z" fill="currentColor"></path></svg>VSR coming soon</span></div>
+              <p class="rf"><b>REFLECTION</b>This lab introduced me to the fundamentals of declarative UI development. I learned how composable functions and layout components work together to create structured Android interfaces.</p>
+              <ul class="tags">
+                <li>Kotlin</li>
+                <li>Jetpack Compose</li>
+                <li>Composable Functions</li>
+                <li>Layouts</li>
+              </ul>
+            </article>
+            <article class="lab rv">
+              <span class="n">02</span>
+              <h3>Lab 02 — Interaction</h3>
+              <p>Development of interactive Android interfaces through user input, event handling, and state management.</p>
+              <div class="vsr" data-t="Lab 2 Interaction video" data-v="lab2"><span><svg aria-hidden="true" height="40" viewbox="0 0 40 40" width="40"><circle cx="20" cy="20" fill="none" r="19" stroke="currentColor" stroke-width="2"></circle><path d="M16 12l14 8-14 8z" fill="currentColor"></path></svg>VSR coming soon</span></div>
+              <p class="rf"><b>REFLECTION</b>This lab helped me understand how applications respond to user interactions. I learned how state changes influence the interface and how interactive components create a more dynamic user experience.</p>
+              <ul class="tags">
+                <li>State Management</li>
+                <li>User Input</li>
+                <li>Event Handling</li>
+                <li>Jetpack Compose</li>
+              </ul>
+            </article>
+            <article class="lab rv">
+              <span class="n">03</span>
+              <h3>Lab 03 — Material Design</h3>
+              <p>Application of Material Design principles to improve the appearance, consistency, and usability of Android applications.</p>
+              <div class="vsr" data-t="Lab 3 Material Design video" data-v="lab3"><span><svg aria-hidden="true" height="40" viewbox="0 0 40 40" width="40"><circle cx="20" cy="20" fill="none" r="19" stroke="currentColor" stroke-width="2"></circle><path d="M16 12l14 8-14 8z" fill="currentColor"></path></svg>VSR coming soon</span></div>
+              <p class="rf"><b>REFLECTION</b>I learned that effective mobile application development involves both functionality and visual design. Material Design helped me create interfaces with more consistent colours, typography, spacing, and components.</p>
+              <ul class="tags">
+                <li>Material 3</li>
+                <li>UI/UX Design</li>
+                <li>Theming</li>
+                <li>Components</li>
+              </ul>
+            </article>
+            <article class="lab rv">
+              <span class="n">04</span>
+              <h3>Lab 04 — Navigation</h3>
+              <p>Implementation of navigation between multiple application screens and management of application structure.</p>
+              <div class="vsr" data-t="Lab 4 Navigation video" data-v="lab4"><span><svg aria-hidden="true" height="40" viewbox="0 0 40 40" width="40"><circle cx="20" cy="20" fill="none" r="19" stroke="currentColor" stroke-width="2"></circle><path d="M16 12l14 8-14 8z" fill="currentColor"></path></svg>VSR coming soon</span></div>
+              <p class="rf"><b>REFLECTION</b>This lab helped me understand how different screens are connected within an Android application. I learned how navigation and shared application state contribute to a more organised and seamless user experience.</p>
+              <ul class="tags">
+                <li>Navigation Compose</li>
+                <li>NavController</li>
+                <li>ViewModel</li>
+                <li>Multi-screen Applications</li>
+              </ul>
+            </article>
+            <article class="lab rv">
+              <span class="n">05</span>
+              <h3>Lab 05 — Room Database</h3>
+              <p>Introduction to persistent local data storage using Room Database and Android application architecture.</p>
+              <div class="vsr" data-t="Lab 5 Room Database video" data-v="lab5"><span><svg aria-hidden="true" height="40" viewbox="0 0 40 40" width="40"><circle cx="20" cy="20" fill="none" r="19" stroke="currentColor" stroke-width="2"></circle><path d="M16 12l14 8-14 8z" fill="currentColor"></path></svg>VSR coming soon</span></div>
+              <p class="rf"><b>REFLECTION</b>This lab helped me understand how application data can remain available beyond a single application session. I learned how entities, DAOs, databases, repositories, and related data components work together to support structured data management.</p>
+              <ul class="tags">
+                <li>Room</li>
+                <li>SQLite</li>
+                <li>Entity</li>
+                <li>DAO</li>
+                <li>Repository</li>
+                <li>Data Persistence</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- PROJECTS / STAYMATE AND PROJECT 2 -->
+      <section id="projects" style="background:#F1EEDF">
+        <div class="wrap">
+          <p class="sec">02 / Selected Projects</p>
+          <h2>Ideas brought to life.</h2>
+          <p class="lead">Applying classroom knowledge to practical mobile application development.</p>
+          <article class="show rv">
+            <div class="vis">
+              <div class="fr"><img alt="StayMate Home screen" class="im" loading="lazy" src="images/home.png"/><span class="ph">images/home.png</span></div>
+              <div class="fr"><img alt="StayMate Managed Listings screen" class="im" loading="lazy" src="images/managed-listings.png"/><span class="ph">images/managed-listings.png</span></div>
+              <div class="fr"><img alt="StayMate MyStay screen" class="im" loading="lazy" src="images/my-stay.png"/><span class="ph">images/my-stay.png</span></div>
+            </div>
+            <div class="body">
+              <span class="lbl" style="align-self:flex-start;margin:0">Project 01 · Lab 4 + Working Features</span>
+              <h3>StayMate</h3>
+              <p class="sub">Student Rental Discovery and Housing Management Application</p>
+              <p>StayMate is an Android mobile application designed to help university students, particularly students around UKM, discover rental accommodation and manage shared living arrangements. It provides a centralised platform for exploring rental listings, checking room availability, saving preferred properties, managing rental listings, and accessing relevant housing information. Project 1 builds upon Lab 4 by extending navigation and application structure into a more complete, functional mobile application.</p>
+              <ul class="f">
+                <li>Browse student rental listings</li>
+                <li>View rental prices and locations</li>
+                <li>Check room availability and occupants</li>
+                <li>View detailed rental information</li>
+                <li>Save preferred listings to a wishlist</li>
+                <li>Create and manage rental listings</li>
+                <li>Manage tenants and shared living</li>
+                <li>Access MyStay information</li>
+                <li>Messages and automated chat responses</li>
+                <li>Navigate between multiple screens</li>
+              </ul>
+              <ul class="tags b">
+                <li>Kotlin</li>
+                <li>Jetpack Compose</li>
+                <li>Material 3</li>
+                <li>Navigation Compose</li>
+                <li>ViewModel</li>
+                <li>Android Studio</li>
+              </ul>
+              <div class="vsr" data-t="StayMate Project 1 video self-report" data-v="project1"><span><svg aria-hidden="true" height="40" viewbox="0 0 40 40" width="40"><circle cx="20" cy="20" fill="none" r="19" stroke="currentColor" stroke-width="2"></circle><path d="M16 12l14 8-14 8z" fill="currentColor"></path></svg>VSR coming soon</span></div>
+              <p class="rf"><b>PROJECT REFLECTION</b>Developing StayMate allowed me to combine the concepts learned throughout the earlier laboratory activities into a more complete mobile application. I gained practical experience in organising multiple screens, managing application state, implementing navigation, and designing interfaces around realistic student needs.</p>
+              <p style="font-size:.92rem">SDG connection: <a class="lnk" href="#sdg">SDG 11 — Sustainable Cities and Communities</a></p>
+              <div><a aria-disabled="true" class="btn off" data-gh="project1">Repository coming soon</a></div>
+            </div>
+          </article>
+          <div class="gh" id="gallery">
+            <div>
+              <p class="sec">StayMate screens</p>
+              <h2 style="margin:0">Inside StayMate.</h2>
+            </div>
+            <div class="gc"><button aria-label="Scroll screenshots left" id="gp">←</button><button aria-label="Scroll screenshots right" id="gn">→</button></div>
+          </div>
+          <p class="lead" style="margin-bottom:8px">A closer look at the interfaces and features developed for the application.</p>
+          <!-- EDIT: screenshot paths (images/ folder) -->
+          <div aria-label="StayMate screenshots, swipe or scroll sideways" class="shots" id="shots" tabindex="0">
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: Home" type="button"><img alt="StayMate Home screen with search bar and rental listings" class="im" loading="lazy" src="images/home.png"/></button><span class="ph">images/home.png</span></div>
+              <figcaption>Home</figcaption>
+            </figure>
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: Wishlist" type="button"><img alt="StayMate Wishlist screen with saved listings" class="im" loading="lazy" src="images/wishlist.png"/></button><span class="ph">images/wishlist.png</span></div>
+              <figcaption>Wishlist</figcaption>
+            </figure>
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: Managed Listings" type="button"><img alt="StayMate Managed Listings showing rooms, occupants and available spots" class="im" loading="lazy" src="images/managed-listings.png"/></button><span class="ph">images/managed-listings.png</span></div>
+              <figcaption>Managed Listings</figcaption>
+            </figure>
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: MyStay" type="button"><img alt="StayMate MyStay screen showing an active stay" class="im" loading="lazy" src="images/my-stay.png"/></button><span class="ph">images/my-stay.png</span></div>
+              <figcaption>MyStay</figcaption>
+            </figure>
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: Profile" type="button"><img alt="StayMate Profile screen of a logged-in demo user" class="im" loading="lazy" src="images/profile.png"/></button><span class="ph">images/profile.png</span></div>
+              <figcaption>Profile</figcaption>
+            </figure>
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: Messages" type="button"><img alt="StayMate Messages screen with a rental enquiry" class="im" loading="lazy" src="images/messages.png"/></button><span class="ph">images/messages.png</span></div>
+              <figcaption>Messages</figcaption>
+            </figure>
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: Rental Details" type="button"><img alt="StayMate Rental Details screen with price and room availability" class="im" loading="lazy" src="images/rental-details.png"/></button><span class="ph">images/rental-details.png</span></div>
+              <figcaption>Rental Details</figcaption>
+            </figure>
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: Add Listing" type="button"><img alt="StayMate Add Rental Listing form" class="im" loading="lazy" src="images/add-listing.png"/></button><span class="ph">images/add-listing.png</span></div>
+              <figcaption>Add Listing</figcaption>
+            </figure>
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: Automated Chat" type="button"><img alt="StayMate automated enquiry chat with quick questions" class="im" loading="lazy" src="images/automated-chat.png"/></button><span class="ph">images/automated-chat.png</span></div>
+              <figcaption>Automated Chat</figcaption>
+            </figure>
+          </div>
+          <div class="sdg rv" id="sdg" style="margin-top:56px">
+            <svg aria-label="SDG 11 icon: number 11 above small buildings" role="img" viewbox="0 0 100 100"><rect fill="#FD9D24" height="100" width="100"></rect><text fill="#292D38" font-family="Georgia,serif" font-size="36" font-weight="700" x="12" y="44">11</text><path d="M12 90V68l12-10 12 10v22zM44 90V62l14-12 14 12v28zM8 90h84" fill="none" stroke="#292D38" stroke-width="3"></path></svg>
+            <div>
+              <p class="sec" style="color:#292D38">SDG 11</p>
+              <h3>Building with purpose.</h3>
+              <p class="k">SDG 11 — Sustainable Cities and Communities</p>
+              <p>StayMate aligns with Sustainable Development Goal 11 by supporting more accessible and organised student housing information. By helping students discover accommodation and manage shared living arrangements, the application contributes towards more informed and connected university communities.</p>
+              <ul>
+                <li>Improved accessibility of student housing information</li>
+                <li>More informed rental decisions</li>
+                <li>Better coordination of shared living arrangements</li>
+                <li>Easier discovery of accommodation within university communities</li>
+              </ul>
+            </div>
+          </div>
+          <article class="show b rv">
+            <div class="vis">
+              <p>Project 02<br/>in progress</p>
+            </div>
+            <div class="body">
+              <span class="lbl" style="align-self:flex-start;margin:0;background:var(--dusty)">Project 02 · Lab 5 + API + Sensors + Cloud</span>
+              <!-- EDIT: replace the bracketed placeholders with your Project 2 details -->
+              <h3>[PROJECT_2_APP_NAME]</h3>
+              <p class="sub">Room Database, API Integration, Sensors and Cloud Computing</p>
+              <p>An extended mobile application development project that builds upon Lab 5 and explores the integration of persistent local storage, external APIs, device sensors, and cloud-based services.</p>
+              <p><strong>Description:</strong> [PROJECT_2_DESCRIPTION]</p>
+              <p><strong>Technology stack:</strong> [PROJECT_2_TECHNOLOGIES]</p>
+              <div class="vsr" data-t="Project 2 video self-report" data-v="project2"><span><svg aria-hidden="true" height="40" viewbox="0 0 40 40" width="40"><circle cx="20" cy="20" fill="none" r="19" stroke="currentColor" stroke-width="2"></circle><path d="M16 12l14 8-14 8z" fill="currentColor"></path></svg>VSR coming soon</span></div>
+              <p class="rf"><b>PROJECT REFLECTION</b>[PROJECT_2_REFLECTION]</p>
+              <div><a aria-disabled="true" class="btn off" data-gh="project2">Repository coming soon</a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- COURSE REFLECTION -->
+      <section id="reflection">
+        <div class="wrap ref">
+          <div>
+            <p class="sec">03 / Reflection</p>
+            <h2>More than just writing code.</h2>
+            <blockquote>“Every feature built is another opportunity to learn.”</blockquote>
+          </div>
+          <div>
+            <p>Throughout this course, I developed a stronger understanding of mobile application development, beginning with fundamental user interface components and progressing towards interactive applications, navigation, and persistent data storage.</p>
+            <p>The laboratory activities allowed me to explore individual development concepts, while the StayMate project challenged me to combine these concepts into a practical application that addresses realistic student needs.</p>
+            <p>I also learned the importance of designing applications that are not only functional but also intuitive, visually consistent, and maintainable. Working through development challenges improved my problem-solving skills and encouraged me to approach technical issues more systematically.</p>
+            <p>This learning experience has strengthened my confidence in Android development and motivated me to continue exploring software development beyond the classroom.</p>
+          </div>
+        </div>
+      </section>
+      <!-- TECHNICAL SKILLS -->
+      <section id="skills" style="padding-top:0">
+        <div class="wrap">
+          <p class="sec">04 / Skills</p>
+          <h2>My developer toolkit.</h2>
+          <div class="sk" style="margin-top:28px">
+            <article class="sc rv">
+              <h3>Programming</h3>
+              <ul class="tags">
+                <li>Kotlin</li>
+                <li>Object-Oriented Programming</li>
+              </ul>
+            </article>
+            <article class="sc rv">
+              <h3>Mobile Application Development</h3>
+              <ul class="tags">
+                <li>Jetpack Compose</li>
+                <li>Material 3</li>
+                <li>Navigation Compose</li>
+                <li>ViewModel</li>
+                <li>State Management</li>
+              </ul>
+            </article>
+            <article class="sc rv">
+              <h3>Database and Architecture</h3>
+              <ul class="tags">
+                <li>Room Database</li>
+                <li>SQLite</li>
+                <li>Entity</li>
+                <li>DAO</li>
+                <li>Repository</li>
+                <li>Android Application Architecture</li>
+              </ul>
+            </article>
+            <article class="sc rv">
+              <h3>Development Tools</h3>
+              <ul class="tags">
+                <li>Android Studio</li>
+                <li>Git</li>
+                <li>GitHub</li>
+              </ul>
+            </article>
+            <article class="sc rv" style="grid-column:span 2">
+              <h3>Design and Problem-Solving</h3>
+              <ul class="tags">
+                <li>UI/UX Design</li>
+                <li>Responsive Interface Design</li>
+                <li>Debugging</li>
+                <li>Application Testing</li>
+                <li>Technical Documentation</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- LEARNING RESOURCES -->
+      <section id="resources" style="background:var(--dusty)">
+        <div class="wrap">
+          <p class="sec">05 / Resources</p>
+          <h2>Learning beyond the classroom.</h2>
+          <p class="lead" style="color:var(--ink)">Official documentation and guides that supported my learning.</p>
+          <ul class="res">
+            <li><a href="https://developer.android.com/" rel="noopener noreferrer" target="_blank"><div><b>Android Developers</b><span>Official guides and API reference.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
+            <li><a href="https://kotlinlang.org/docs/home.html" rel="noopener noreferrer" target="_blank"><div><b>Kotlin Documentation</b><span>Language reference and tutorials.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
+            <li><a href="https://developer.android.com/compose" rel="noopener noreferrer" target="_blank"><div><b>Jetpack Compose</b><span>Declarative UI toolkit for Android.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
+            <li><a href="https://m3.material.io/" rel="noopener noreferrer" target="_blank"><div><b>Material Design 3</b><span>Design system guidelines and components.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
+            <li><a href="https://developer.android.com/guide/navigation" rel="noopener noreferrer" target="_blank"><div><b>Android Navigation</b><span>Moving between screens in an app.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
+            <li><a href="https://developer.android.com/training/data-storage/room" rel="noopener noreferrer" target="_blank"><div><b>Room Database</b><span>Local persistence with entities and DAOs.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
+            <li><a href="https://developer.android.com/topic/architecture" rel="noopener noreferrer" target="_blank"><div><b>Android Application Architecture</b><span>Recommended structure and ViewModel.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
+            <li><a href="https://docs.github.com/" rel="noopener noreferrer" target="_blank"><div><b>GitHub Documentation</b><span>Version control and repository hosting.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
+          </ul>
+          <div class="ai">
+            <strong>AI acknowledgement</strong>
+            <p>AI-assisted tools were used to support learning, concept clarification, debugging, documentation, and website development. All submitted work was reviewed and adapted to ensure that it reflects my understanding and the requirements of the course.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <p class="big">Always learning, always growing.</p>
+        <div class="ft">
+          <div>
+            <p style="color:#fff;font-weight:600">Nur Aina Nabiha binti Muhd Hisham</p>
+            <p>A212411</p>
+            <p>TM2213 Mobile Application Programming</p>
+            <p>Universiti Kebangsaan Malaysia</p>
+            <p>© <span id="yr">2026</span></p>
+          </div>
+          <p><a href="#home">Back to top ↑</a>  ·  <a data-gp-f="">GitHub · coming soon</a></p>
+        </div>
+      </div>
+    </footer>
+    <dialog aria-label="Screenshot viewer" id="lbx">
+      <button aria-label="Close viewer" id="lx">×</button><button aria-label="Previous screenshot" id="lp">‹</button>
+      <figure>
+        <img alt="" id="li"/>
+        <figcaption id="lc"></figcaption>
+      </figure>
+      <button aria-label="Next screenshot" id="ln">›</button>
+    </dialog>
+    <script>
+    // 1. PORTFOLIO CONFIGURATION — update video and repository links here.
+    const portfolioConfig = {
+      githubProfile: "https://github.com/ainanabihaa",
+      videos: {
+        lab1: "https://youtu.be/9bvBOZWqFaU",
+        lab2: "https://youtu.be/3KNmQbNMqGo",
+        lab3: "https://youtu.be/VOIoCyMTocg",
+        lab4: "https://youtu.be/PGoIoqLJ7HU",
+        lab5: "https://youtu.be/RTDEB2_TKps",
+        project1: "https://youtu.be/w97rat79MYc",
+        project2: "" // Add Project 2 video when ready.
+      },
+      repositories: {
+        project1: "https://github.com/ainanabihaa/A212411_NurAinaNabiha_Norizal_Project1",
+        project2: "" // Add Project 2 repository when ready.
+      }
+    };
 
-<section id="labs"><div class="wrap">
-  <p class="sec">01 / Coursework</p><h2>My learning journey.</h2>
-  <p class="lead">A collection of practical activities, video self-reports, and reflections documenting my progress in Android application development.</p>
-  <!-- EDIT: YouTube links go in portfolioConfig at the start of the script -->
-  <div class="labs">
-    <article class="lab rv"><span class="n">01</span><h3>Lab 01 — UI Development</h3><p>Introduction to Android user interface development using Kotlin and Jetpack Compose, focusing on composable functions, layouts, and fundamental UI components.</p>
-      <div class="vsr" data-v="lab1" data-t="Lab 1 UI Development video"><span><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 12l14 8-14 8z" fill="currentColor"/></svg>VSR coming soon</span></div>
-      <p class="rf"><b>REFLECTION</b>This lab introduced me to the fundamentals of declarative UI development. I learned how composable functions and layout components work together to create structured Android interfaces.</p>
-      <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Composable Functions</li><li>Layouts</li></ul></article>
-    <article class="lab rv"><span class="n">02</span><h3>Lab 02 — Interaction</h3><p>Development of interactive Android interfaces through user input, event handling, and state management.</p>
-      <div class="vsr" data-v="lab2" data-t="Lab 2 Interaction video"><span><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 12l14 8-14 8z" fill="currentColor"/></svg>VSR coming soon</span></div>
-      <p class="rf"><b>REFLECTION</b>This lab helped me understand how applications respond to user interactions. I learned how state changes influence the interface and how interactive components create a more dynamic user experience.</p>
-      <ul class="tags"><li>State Management</li><li>User Input</li><li>Event Handling</li><li>Jetpack Compose</li></ul></article>
-    <article class="lab rv"><span class="n">03</span><h3>Lab 03 — Material Design</h3><p>Application of Material Design principles to improve the appearance, consistency, and usability of Android applications.</p>
-      <div class="vsr" data-v="lab3" data-t="Lab 3 Material Design video"><span><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 12l14 8-14 8z" fill="currentColor"/></svg>VSR coming soon</span></div>
-      <p class="rf"><b>REFLECTION</b>I learned that effective mobile application development involves both functionality and visual design. Material Design helped me create interfaces with more consistent colours, typography, spacing, and components.</p>
-      <ul class="tags"><li>Material 3</li><li>UI/UX Design</li><li>Theming</li><li>Components</li></ul></article>
-    <article class="lab rv"><span class="n">04</span><h3>Lab 04 — Navigation</h3><p>Implementation of navigation between multiple application screens and management of application structure.</p>
-      <div class="vsr" data-v="lab4" data-t="Lab 4 Navigation video"><span><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 12l14 8-14 8z" fill="currentColor"/></svg>VSR coming soon</span></div>
-      <p class="rf"><b>REFLECTION</b>This lab helped me understand how different screens are connected within an Android application. I learned how navigation and shared application state contribute to a more organised and seamless user experience.</p>
-      <ul class="tags"><li>Navigation Compose</li><li>NavController</li><li>ViewModel</li><li>Multi-screen Applications</li></ul></article>
-    <article class="lab rv"><span class="n">05</span><h3>Lab 05 — Room Database</h3><p>Introduction to persistent local data storage using Room Database and Android application architecture.</p>
-      <div class="vsr" data-v="lab5" data-t="Lab 5 Room Database video"><span><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 12l14 8-14 8z" fill="currentColor"/></svg>VSR coming soon</span></div>
-      <p class="rf"><b>REFLECTION</b>This lab helped me understand how application data can remain available beyond a single application session. I learned how entities, DAOs, databases, repositories, and related data components work together to support structured data management.</p>
-      <ul class="tags"><li>Room</li><li>SQLite</li><li>Entity</li><li>DAO</li><li>Repository</li><li>Data Persistence</li></ul></article>
-  </div>
-</div></section>
+    // 2. HELPER FUNCTIONS
+    const selectAll = (selector, root = document) => [...root.querySelectorAll(selector)];
+    const videoIdPattern = /^[\w-]{11}$/;
+    const isHttpsUrl = url => /^https:\/\//.test(url || "");
 
-<section id="projects" style="background:#F1EEDF"><div class="wrap">
-  <p class="sec">02 / Selected Projects</p><h2>Ideas brought to life.</h2>
-  <p class="lead">Applying classroom knowledge to practical mobile application development.</p>
+    // Extract the video ID from a YouTube URL or a raw ID.
+    function getVideoId(url) {
+      url = (url || "").trim();
+      if (videoIdPattern.test(url)) return url;
 
-  <article class="show rv">
-    <div class="vis">
-      <div class="fr"><img class="im" src="images/home.png" alt="StayMate Home screen" loading="lazy"><span class="ph">images/home.png</span></div>
-      <div class="fr"><img class="im" src="images/managed-listings.png" alt="StayMate Managed Listings screen" loading="lazy"><span class="ph">images/managed-listings.png</span></div>
-      <div class="fr"><img class="im" src="images/my-stay.png" alt="StayMate MyStay screen" loading="lazy"><span class="ph">images/my-stay.png</span></div>
-    </div>
-    <div class="body">
-      <span class="lbl" style="align-self:flex-start;margin:0">Project 01 · Lab 4 + Working Features</span>
-      <h3>StayMate</h3><p class="sub">Student Rental Discovery and Housing Management Application</p>
-      <p>StayMate is an Android mobile application designed to help university students, particularly students around UKM, discover rental accommodation and manage shared living arrangements. It provides a centralised platform for exploring rental listings, checking room availability, saving preferred properties, managing rental listings, and accessing relevant housing information. Project 1 builds upon Lab 4 by extending navigation and application structure into a more complete, functional mobile application.</p>
-      <ul class="f"><li>Browse student rental listings</li><li>View rental prices and locations</li><li>Check room availability and occupants</li><li>View detailed rental information</li><li>Save preferred listings to a wishlist</li><li>Create and manage rental listings</li><li>Manage tenants and shared living</li><li>Access MyStay information</li><li>Messages and automated chat responses</li><li>Navigate between multiple screens</li></ul>
-      <ul class="tags b"><li>Kotlin</li><li>Jetpack Compose</li><li>Material 3</li><li>Navigation Compose</li><li>ViewModel</li><li>Android Studio</li></ul>
-      <div class="vsr" data-v="project1" data-t="StayMate Project 1 video self-report"><span><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 12l14 8-14 8z" fill="currentColor"/></svg>VSR coming soon</span></div>
-      <p class="rf"><b>PROJECT REFLECTION</b>Developing StayMate allowed me to combine the concepts learned throughout the earlier laboratory activities into a more complete mobile application. I gained practical experience in organising multiple screens, managing application state, implementing navigation, and designing interfaces around realistic student needs.</p>
-      <p style="font-size:.92rem">SDG connection: <a class="lnk" href="#sdg">SDG 11 — Sustainable Cities and Communities</a></p>
-      <div><a class="btn off" data-gh="project1" aria-disabled="true">Repository coming soon</a></div>
-    </div>
-  </article>
+      try {
+        const parsed = new URL(url);
+        const host = parsed.hostname.replace(/^(www|m)\./, "");
+        let id = "";
 
-  <div class="gh" id="gallery"><div><p class="sec">StayMate screens</p><h2 style="margin:0">Inside StayMate.</h2></div>
-    <div class="gc"><button id="gp" aria-label="Scroll screenshots left">←</button><button id="gn" aria-label="Scroll screenshots right">→</button></div></div>
-  <p class="lead" style="margin-bottom:8px">A closer look at the interfaces and features developed for the application.</p>
-  <!-- EDIT: screenshot paths (images/ folder) -->
-  <div class="shots" id="shots" tabindex="0" aria-label="StayMate screenshots, swipe or scroll sideways">
-    <figure><div class="fr"><button type="button" aria-label="Enlarge: Home"><img class="im" src="images/home.png" alt="StayMate Home screen with search bar and rental listings" loading="lazy"></button><span class="ph">images/home.png</span></div><figcaption>Home</figcaption></figure>
-    <figure><div class="fr"><button type="button" aria-label="Enlarge: Wishlist"><img class="im" src="images/wishlist.png" alt="StayMate Wishlist screen with saved listings" loading="lazy"></button><span class="ph">images/wishlist.png</span></div><figcaption>Wishlist</figcaption></figure>
-    <figure><div class="fr"><button type="button" aria-label="Enlarge: Managed Listings"><img class="im" src="images/managed-listings.png" alt="StayMate Managed Listings showing rooms, occupants and available spots" loading="lazy"></button><span class="ph">images/managed-listings.png</span></div><figcaption>Managed Listings</figcaption></figure>
-    <figure><div class="fr"><button type="button" aria-label="Enlarge: MyStay"><img class="im" src="images/my-stay.png" alt="StayMate MyStay screen showing an active stay" loading="lazy"></button><span class="ph">images/my-stay.png</span></div><figcaption>MyStay</figcaption></figure>
-    <figure><div class="fr"><button type="button" aria-label="Enlarge: Profile"><img class="im" src="images/profile.png" alt="StayMate Profile screen of a logged-in demo user" loading="lazy"></button><span class="ph">images/profile.png</span></div><figcaption>Profile</figcaption></figure>
-    <figure><div class="fr"><button type="button" aria-label="Enlarge: Messages"><img class="im" src="images/messages.png" alt="StayMate Messages screen with a rental enquiry" loading="lazy"></button><span class="ph">images/messages.png</span></div><figcaption>Messages</figcaption></figure>
-    <figure><div class="fr"><button type="button" aria-label="Enlarge: Rental Details"><img class="im" src="images/rental-details.png" alt="StayMate Rental Details screen with price and room availability" loading="lazy"></button><span class="ph">images/rental-details.png</span></div><figcaption>Rental Details</figcaption></figure>
-    <figure><div class="fr"><button type="button" aria-label="Enlarge: Add Listing"><img class="im" src="images/add-listing.png" alt="StayMate Add Rental Listing form" loading="lazy"></button><span class="ph">images/add-listing.png</span></div><figcaption>Add Listing</figcaption></figure>
-    <figure><div class="fr"><button type="button" aria-label="Enlarge: Automated Chat"><img class="im" src="images/automated-chat.png" alt="StayMate automated enquiry chat with quick questions" loading="lazy"></button><span class="ph">images/automated-chat.png</span></div><figcaption>Automated Chat</figcaption></figure>
-  </div>
+        if (host === "youtu.be") {
+          id = parsed.pathname.slice(1);
+        } else if (/^youtube(-nocookie)?\.com$/.test(host)) {
+          id = parsed.searchParams.get("v") ||
+            (parsed.pathname.match(/\/(?:embed|shorts|live)\/([\w-]{11})/) || [])[1] || "";
+        }
+        return videoIdPattern.test(id) ? id : "";
+      } catch (error) {
+        return "";
+      }
+    }
 
-  <div class="sdg rv" id="sdg" style="margin-top:56px">
-    <svg viewBox="0 0 100 100" role="img" aria-label="SDG 11 icon: number 11 above small buildings"><rect width="100" height="100" fill="#FD9D24"/><text x="12" y="44" font-size="36" font-weight="700" fill="#292D38" font-family="Georgia,serif">11</text><path d="M12 90V68l12-10 12 10v22zM44 90V62l14-12 14 12v28zM8 90h84" fill="none" stroke="#292D38" stroke-width="3"/></svg>
-    <div><p class="sec" style="color:#292D38">SDG 11</p><h3>Building with purpose.</h3><p class="k">SDG 11 — Sustainable Cities and Communities</p>
-      <p>StayMate aligns with Sustainable Development Goal 11 by supporting more accessible and organised student housing information. By helping students discover accommodation and manage shared living arrangements, the application contributes towards more informed and connected university communities.</p>
-      <ul><li>Improved accessibility of student housing information</li><li>More informed rental decisions</li><li>Better coordination of shared living arrangements</li><li>Easier discovery of accommodation within university communities</li></ul></div>
-  </div>
+    // 3. YOUTUBE VIDEO PLAYERS
+    // Keep the placeholder when no valid video link has been provided.
+    selectAll("[data-v]").forEach(container => {
+      const id = getVideoId(portfolioConfig.videos[container.dataset.v]);
+      if (id) {
+        container.innerHTML = `
+          <iframe
+            src="https://www.youtube.com/embed/${id}"
+            title="${container.dataset.t}"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>`;
+      }
+    });
 
-  <article class="show b rv">
-    <div class="vis"><p>Project 02<br>in progress</p></div>
-    <div class="body">
-      <span class="lbl" style="align-self:flex-start;margin:0;background:var(--dusty)">Project 02 · Lab 5 + API + Sensors + Cloud</span>
-      <!-- EDIT: replace the bracketed placeholders with your Project 2 details -->
-      <h3>[PROJECT_2_APP_NAME]</h3><p class="sub">Room Database, API Integration, Sensors and Cloud Computing</p>
-      <p>An extended mobile application development project that builds upon Lab 5 and explores the integration of persistent local storage, external APIs, device sensors, and cloud-based services.</p>
-      <p><strong>Description:</strong> [PROJECT_2_DESCRIPTION]</p>
-      <p><strong>Technology stack:</strong> [PROJECT_2_TECHNOLOGIES]</p>
-      <div class="vsr" data-v="project2" data-t="Project 2 video self-report"><span><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 12l14 8-14 8z" fill="currentColor"/></svg>VSR coming soon</span></div>
-      <p class="rf"><b>PROJECT REFLECTION</b>[PROJECT_2_REFLECTION]</p>
-      <div><a class="btn off" data-gh="project2" aria-disabled="true">Repository coming soon</a></div>
-    </div>
-  </article>
-</div></section>
+    // 4. GITHUB LINKS — activate buttons when a URL is available.
+    selectAll("[data-gh]").forEach(link => {
+      const url = portfolioConfig.repositories[link.dataset.gh];
+      if (isHttpsUrl(url)) {
+        link.href = url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.className = "btn";
+        link.removeAttribute("aria-disabled");
+        link.textContent = "View GitHub Repository";
+      }
+    });
 
-<section id="reflection"><div class="wrap ref">
-  <div><p class="sec">03 / Reflection</p><h2>More than just writing code.</h2><blockquote>“Every feature built is another opportunity to learn.”</blockquote></div>
-  <div>
-    <p>Throughout this course, I developed a stronger understanding of mobile application development, beginning with fundamental user interface components and progressing towards interactive applications, navigation, and persistent data storage.</p>
-    <p>The laboratory activities allowed me to explore individual development concepts, while the StayMate project challenged me to combine these concepts into a practical application that addresses realistic student needs.</p>
-    <p>I also learned the importance of designing applications that are not only functional but also intuitive, visually consistent, and maintainable. Working through development challenges improved my problem-solving skills and encouraged me to approach technical issues more systematically.</p>
-    <p>This learning experience has strengthened my confidence in Android development and motivated me to continue exploring software development beyond the classroom.</p>
-  </div>
-</div></section>
+    if (isHttpsUrl(portfolioConfig.githubProfile)) {
+      selectAll("[data-gp],[data-gp-f]").forEach(link => {
+        link.href = portfolioConfig.githubProfile;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.removeAttribute("aria-disabled");
+        link.classList.remove("off");
+        link.textContent = "GitHub";
+      });
+    }
+    document.getElementById("yr").textContent = new Date().getFullYear();
 
-<section id="skills" style="padding-top:0"><div class="wrap">
-  <p class="sec">04 / Skills</p><h2>My developer toolkit.</h2>
-  <div class="sk" style="margin-top:28px">
-    <article class="sc rv"><h3>Programming</h3><ul class="tags"><li>Kotlin</li><li>Object-Oriented Programming</li></ul></article>
-    <article class="sc rv"><h3>Mobile Application Development</h3><ul class="tags"><li>Jetpack Compose</li><li>Material 3</li><li>Navigation Compose</li><li>ViewModel</li><li>State Management</li></ul></article>
-    <article class="sc rv"><h3>Database and Architecture</h3><ul class="tags"><li>Room Database</li><li>SQLite</li><li>Entity</li><li>DAO</li><li>Repository</li><li>Android Application Architecture</li></ul></article>
-    <article class="sc rv"><h3>Development Tools</h3><ul class="tags"><li>Android Studio</li><li>Git</li><li>GitHub</li></ul></article>
-    <article class="sc rv" style="grid-column:span 2"><h3>Design and Problem-Solving</h3><ul class="tags"><li>UI/UX Design</li><li>Responsive Interface Design</li><li>Debugging</li><li>Application Testing</li><li>Technical Documentation</li></ul></article>
-  </div>
-</div></section>
+    // 5. SCREENSHOT FALLBACK — show a placeholder if an image cannot load.
+    selectAll("img.im").forEach(img => {
+      const showFallback = () => {
+        img.closest(".fr").classList.add("miss");
+        const button = img.closest("button");
+        if (button) button.disabled = true;
+      };
+      img.addEventListener("error", showFallback);
+      if (img.complete && !img.naturalWidth && img.getAttribute("src")) showFallback();
+    });
 
-<section id="resources" style="background:var(--dusty)"><div class="wrap">
-  <p class="sec">05 / Resources</p><h2>Learning beyond the classroom.</h2>
-  <p class="lead" style="color:var(--ink)">Official documentation and guides that supported my learning.</p>
-  <ul class="res">
-    <li><a href="https://developer.android.com/" target="_blank" rel="noopener noreferrer"><div><b>Android Developers</b><span>Official guides and API reference.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
-    <li><a href="https://kotlinlang.org/docs/home.html" target="_blank" rel="noopener noreferrer"><div><b>Kotlin Documentation</b><span>Language reference and tutorials.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
-    <li><a href="https://developer.android.com/compose" target="_blank" rel="noopener noreferrer"><div><b>Jetpack Compose</b><span>Declarative UI toolkit for Android.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
-    <li><a href="https://m3.material.io/" target="_blank" rel="noopener noreferrer"><div><b>Material Design 3</b><span>Design system guidelines and components.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
-    <li><a href="https://developer.android.com/guide/navigation" target="_blank" rel="noopener noreferrer"><div><b>Android Navigation</b><span>Moving between screens in an app.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
-    <li><a href="https://developer.android.com/training/data-storage/room" target="_blank" rel="noopener noreferrer"><div><b>Room Database</b><span>Local persistence with entities and DAOs.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
-    <li><a href="https://developer.android.com/topic/architecture" target="_blank" rel="noopener noreferrer"><div><b>Android Application Architecture</b><span>Recommended structure and ViewModel.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
-    <li><a href="https://docs.github.com/" target="_blank" rel="noopener noreferrer"><div><b>GitHub Documentation</b><span>Version control and repository hosting.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
-  </ul>
-  <div class="ai"><strong>AI acknowledgement</strong><p>AI-assisted tools were used to support learning, concept clarification, debugging, documentation, and website development. All submitted work was reviewed and adapted to ensure that it reflects my understanding and the requirements of the course.</p></div>
-</div></section>
-</main>
+    // 6. MOBILE NAVIGATION AND ACTIVE SECTION
+    const menuButton = document.getElementById("nb");
+    const menu = document.getElementById("mn");
+    const navLinks = selectAll("#mn a");
+    menuButton.onclick = () => menuButton.setAttribute("aria-expanded", menu.classList.toggle("open"));
+    navLinks.forEach(link => link.addEventListener("click", () => {
+      menu.classList.remove("open");
+      menuButton.setAttribute("aria-expanded", "false");
+    }));
+    const sectionObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(link => link.classList.toggle("on", link.getAttribute("href") === "#" + entry.target.id));
+        }
+      });
+    }, { rootMargin: "-40% 0px -55% 0px" });
+    selectAll("section[id]").forEach(section => sectionObserver.observe(section));
 
-<footer><div class="wrap">
-  <p class="big">Always learning, always growing.</p>
-  <div class="ft"><div><p style="color:#fff;font-weight:600">Nur Aina Nabiha binti Muhd Hisham</p><p>A212411</p><p>TM2213 Mobile Application Programming</p><p>Universiti Kebangsaan Malaysia</p><p>© <span id="yr">2026</span></p></div>
-  <p><a href="#home">Back to top ↑</a> &nbsp;·&nbsp; <a data-gp-f>GitHub · coming soon</a></p></div>
-</div></footer>
+    // 7. SCROLL REVEAL ANIMATION — reveal each element once.
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: .08 });
+    selectAll(".rv").forEach(element => revealObserver.observe(element));
 
-<dialog id="lbx" aria-label="Screenshot viewer">
-  <button id="lx" aria-label="Close viewer">×</button><button id="lp" aria-label="Previous screenshot">‹</button>
-  <figure><img id="li" alt=""><figcaption id="lc"></figcaption></figure><button id="ln" aria-label="Next screenshot">›</button>
-</dialog>
+    // 8. SCREENSHOT GALLERY AND LIGHTBOX
+    const gallery = document.getElementById("shots");
+    document.getElementById("gp").onclick = () => gallery.scrollBy({ left: -440, behavior: "smooth" });
+    document.getElementById("gn").onclick = () => gallery.scrollBy({ left: 440, behavior: "smooth" });
 
-<script>
-/* ===== EDIT HERE: paste YouTube links (watch, youtu.be, shorts, embed or raw ID) and GitHub URLs ===== */
-const portfolioConfig={
-  githubProfile:"https://github.com/ainanabihaa",
-  
-  videos:{
-    lab1:"https://youtu.be/9bvBOZWqFaU",
-    lab2:"https://youtu.be/3KNmQbNMqGo",
-    lab3:"https://youtu.be/VOIoCyMTocg",
-    lab4:"https://youtu.be/PGoIoqLJ7HU",
-    lab5:"https://youtu.be/RTDEB2_TKps",
-    project1:"https://youtu.be/w97rat79MYc",
-    project2:""},
-  
-  repositories:{
-    project1:"https://github.com/ainanabihaa/A212411_NurAinaNabiha_Norizal_Project1",
-    project2:""}
-};
-const $=(s,r=document)=>[...r.querySelectorAll(s)],ID=/^[\w-]{11}$/;
-function vid(u){u=(u||"").trim();if(ID.test(u))return u;try{const x=new URL(u),h=x.hostname.replace(/^(www|m)\./,"");let i="";
-  if(h==="youtu.be")i=x.pathname.slice(1);else if(/^youtube(-nocookie)?\.com$/.test(h))i=x.searchParams.get("v")||(x.pathname.match(/\/(?:embed|shorts|live)\/([\w-]{11})/)||[])[1]||"";
-  return ID.test(i)?i:""}catch(e){return""}}
-const web=u=>/^https:\/\//.test(u||"");
-$("[data-v]").forEach(e=>{const id=vid(portfolioConfig.videos[e.dataset.v]);if(id)e.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'" title="'+e.dataset.t+'" loading="lazy" allowfullscreen allow="fullscreen; picture-in-picture; encrypted-media"></iframe>'});
-$("[data-gh]").forEach(e=>{const u=portfolioConfig.repositories[e.dataset.gh];if(web(u)){e.href=u;e.target="_blank";e.rel="noopener noreferrer";e.className="btn";e.removeAttribute("aria-disabled");e.textContent="View GitHub Repository"}});
-if(web(portfolioConfig.githubProfile)){$("[data-gp],[data-gp-f]").forEach(e=>{e.href=portfolioConfig.githubProfile;e.target="_blank";e.rel="noopener noreferrer";e.removeAttribute("aria-disabled");e.classList.remove("off");e.textContent="GitHub"})}
-document.getElementById("yr").textContent=new Date().getFullYear();
-/* missing screenshots -> placeholder */
-$("img.im").forEach(i=>{const f=()=>{i.closest(".fr").classList.add("miss");const b=i.closest("button");if(b)b.disabled=true};i.addEventListener("error",f);if(i.complete&&!i.naturalWidth&&i.getAttribute("src"))f()});
-/* nav */
-const nb=document.getElementById("nb"),mn=document.getElementById("mn"),ls=$("#mn a");
-nb.onclick=()=>nb.setAttribute("aria-expanded",mn.classList.toggle("open"));
-ls.forEach(a=>a.addEventListener("click",()=>{mn.classList.remove("open");nb.setAttribute("aria-expanded","false")}));
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)ls.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-40% 0px -55% 0px"});
-$("section[id]").forEach(s=>io.observe(s));
-/* entrance */
-const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.08});
-$(".rv").forEach(e=>ro.observe(e));
-/* gallery + lightbox */
-const sh=document.getElementById("shots");
-gp.onclick=()=>sh.scrollBy({left:-440,behavior:"smooth"});gn.onclick=()=>sh.scrollBy({left:440,behavior:"smooth"});
-const L=document.getElementById("lbx"),imgs=$(".shots img");let cur=0,opener=null;
-function show(i,d){d=d||1;for(let k=0;k<imgs.length;k++){cur=(i+imgs.length)%imgs.length;if(imgs[cur].naturalWidth)break;i+=d}
-  const m=imgs[cur];li.src=m.src;li.alt=m.alt;lc.textContent=m.closest("figure").querySelector("figcaption").textContent;if(!L.open)L.showModal()}
-imgs.forEach((m,i)=>m.closest("button").addEventListener("click",e=>{opener=e.currentTarget;show(i)}));
-lx.onclick=()=>L.close();lp.onclick=()=>show(cur-1,-1);ln.onclick=()=>show(cur+1,1);
-L.addEventListener("click",e=>{if(e.target===L)L.close()});
-L.addEventListener("close",()=>{if(opener)opener.focus()});
-L.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")show(cur-1,-1);if(e.key==="ArrowRight")show(cur+1,1)});
-</script>
-</body>
+    const lightbox = document.getElementById("lbx");
+    const galleryImages = selectAll(".shots img");
+    const lightboxImage = document.getElementById("li");
+    const lightboxCaption = document.getElementById("lc");
+    let currentIndex = 0;
+    let opener = null;
+
+    // Skip unavailable images and wrap around at either end of the gallery.
+    function showScreenshot(index, direction = 1) {
+      for (let attempt = 0; attempt < galleryImages.length; attempt++) {
+        currentIndex = (index + galleryImages.length) % galleryImages.length;
+        if (galleryImages[currentIndex].naturalWidth) break;
+        index += direction;
+      }
+      const img = galleryImages[currentIndex];
+      lightboxImage.src = img.src;
+      lightboxImage.alt = img.alt;
+      lightboxCaption.textContent = img.closest("figure").querySelector("figcaption").textContent;
+      if (!lightbox.open) lightbox.showModal();
+    }
+
+    galleryImages.forEach((img, index) => {
+      img.closest("button").addEventListener("click", event => {
+        opener = event.currentTarget;
+        showScreenshot(index);
+      });
+    });
+    document.getElementById("lx").onclick = () => lightbox.close();
+    document.getElementById("lp").onclick = () => showScreenshot(currentIndex - 1, -1);
+    document.getElementById("ln").onclick = () => showScreenshot(currentIndex + 1, 1);
+    lightbox.addEventListener("click", event => {
+      if (event.target === lightbox) lightbox.close();
+    });
+    lightbox.addEventListener("close", () => {
+      if (opener) opener.focus();
+    });
+    lightbox.addEventListener("keydown", event => {
+      if (event.key === "ArrowLeft") showScreenshot(currentIndex - 1, -1);
+      if (event.key === "ArrowRight") showScreenshot(currentIndex + 1, 1);
+    });
+  </script>
+  </body>
 </html>
