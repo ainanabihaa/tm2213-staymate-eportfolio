@@ -337,9 +337,20 @@ footer a{color:var(--butter)}
 <script>
 /* ===== EDIT HERE: paste YouTube links (watch, youtu.be, shorts, embed or raw ID) and GitHub URLs ===== */
 const portfolioConfig={
-  githubProfile:"",
-  videos:{lab1:"",lab2:"",lab3:"",lab4:"",lab5:"",project1:"",project2:""},
-  repositories:{project1:"",project2:""}
+  githubProfile:"https://github.com/ainanabihaa",
+  
+  videos:{
+    lab1:"https://youtu.be/9bvBOZWqFaU",
+    lab2:"https://youtu.be/3KNmQbNMqGo",
+    lab3:"https://youtu.be/VOIoCyMTocg",
+    lab4:"https://youtu.be/PGoIoqLJ7HU",
+    lab5:"https://youtu.be/RTDEB2_TKps",
+    project1:"https://youtu.be/w97rat79MYc",
+    project2:""},
+  
+  repositories:{
+    project1:"https://github.com/ainanabihaa/A212411_NurAinaNabiha_Norizal_Project1",
+    project2:""}
 };
 const $=(s,r=document)=>[...r.querySelectorAll(s)],ID=/^[\w-]{11}$/;
 function vid(u){u=(u||"").trim();if(ID.test(u))return u;try{const x=new URL(u),h=x.hostname.replace(/^(www|m)\./,"");let i="";
