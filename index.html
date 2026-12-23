@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>aina. | Nur Aina Nabiha – TM2213 e-Portfolio</title>
+<title>A212411_NurAinaNabiha_Norizal_Project2</title>
 <meta content="Personal e-Portfolio of Nur Aina Nabiha binti Muhd Hisham (A212411) for TM2213 Mobile Application Programming, UKM. Featuring StayMate." name="description"/>
 <meta content="#F8F6ED" name="theme-color"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -689,8 +689,8 @@
 
     .show.b .vis {
       background: var(--dusty);
-      align-items: center;
-      min-height: 240px;
+      align-items: flex-start;
+      min-height: 420px;
     }
 
     .show.b .vis p {
@@ -1255,12 +1255,12 @@
           </article>
           <div class="gh" id="gallery">
             <div>
-              <p class="sec">StayMate screens</p>
-              <h2 style="margin:0">Inside StayMate.</h2>
+              <p class="sec">Project 01 · Application Screens</p>
+              <h2 style="margin:0">Inside StayMate — Project 1.</h2>
             </div>
-            <div class="gc"><button aria-label="Scroll screenshots left" id="gp">←</button><button aria-label="Scroll screenshots right" id="gn">→</button></div>
+            <div class="gc"><button aria-label="Scroll screenshots left" data-scroll="-1" data-gallery="shots">←</button><button aria-label="Scroll screenshots right" data-scroll="1" data-gallery="shots">→</button></div>
           </div>
-          <p class="lead" style="margin-bottom:8px">A closer look at the interfaces and features developed for the application.</p>
+          <p class="lead" style="margin-bottom:8px">A closer look at the interfaces and features developed during Project 1.</p>
           <!-- EDIT: screenshot paths (images/ folder) -->
           <div aria-label="StayMate screenshots, swipe or scroll sideways" class="shots" id="shots" tabindex="0">
             <figure>
@@ -1315,23 +1315,107 @@
               </ul>
             </div>
           </div>
+          <!-- PROJECT 2 — CLOUD-INTEGRATED STAYMATE -->
           <article class="show b rv">
             <div class="vis">
-              <p>Project 02<br/>in progress</p>
+              <div class="fr"><img alt="Project 2 — Home" class="im" loading="lazy" src="images/project2/home.png"/><span class="ph">images/project2/home.png</span></div>
+              <div class="fr"><img alt="Project 2 — Map" class="im" loading="lazy" src="images/project2/map.png"/><span class="ph">images/project2/map.png</span></div>
+              <div class="fr"><img alt="Project 2 — Chat" class="im" loading="lazy" src="images/project2/chat.png"/><span class="ph">images/project2/chat.png</span></div>
             </div>
             <div class="body">
               <span class="lbl" style="align-self:flex-start;margin:0;background:var(--dusty)">Project 02 · Lab 5 + API + Sensors + Cloud</span>
-              <!-- EDIT: replace the bracketed placeholders with your Project 2 details -->
-              <h3>[PROJECT_2_APP_NAME]</h3>
-              <p class="sub">Room Database, API Integration, Sensors and Cloud Computing</p>
-              <p>An extended mobile application development project that builds upon Lab 5 and explores the integration of persistent local storage, external APIs, device sensors, and cloud-based services.</p>
-              <p><strong>Description:</strong> [PROJECT_2_DESCRIPTION]</p>
-              <p><strong>Technology stack:</strong> [PROJECT_2_TECHNOLOGIES]</p>
+              <h3>StayMate</h3>
+              <p class="sub">Cloud-Integrated Student Rental Discovery and Housing Management Application</p>
+              <p>Project 2 extends StayMate into a connected mobile application with persistent local storage, cloud-based rental information, user authentication and location-aware accommodation discovery. Building upon Lab 5 and Project 1, the application integrates Room Database and Firebase services to support more realistic rental management and communication between users.</p>
+              <ul class="f">
+                <li>Register and sign in with Firebase Authentication</li>
+                <li>Sign in with Google</li>
+                <li>Browse cloud-based rental listings</li>
+                <li>Create and manage rental listings</li>
+                <li>Detect distance to UKM campuses dynamically</li>
+                <li>Explore rental locations through map integration</li>
+                <li>Exchange real-time messages</li>
+                <li>Access persistent local data using Room</li>
+              </ul>
+              <ul class="tags">
+                <li>Kotlin</li>
+                <li>Jetpack Compose</li>
+                <li>Material 3</li>
+                <li>Navigation Compose</li>
+                <li>ViewModel</li>
+                <li>Room Database</li>
+                <li>Firebase Authentication</li>
+                <li>Cloud Firestore</li>
+                <li>Google Sign-In</li>
+                <li>Location Services</li>
+                <li>Map Integration</li>
+                <li>Android Studio</li>
+              </ul>
               <div class="vsr" data-t="Project 2 video self-report" data-v="project2"><span><svg aria-hidden="true" height="40" viewbox="0 0 40 40" width="40"><circle cx="20" cy="20" fill="none" r="19" stroke="currentColor" stroke-width="2"></circle><path d="M16 12l14 8-14 8z" fill="currentColor"></path></svg>VSR coming soon</span></div>
-              <p class="rf"><b>PROJECT REFLECTION</b>[PROJECT_2_REFLECTION]</p>
+              <p class="rf"><b>PROJECT REFLECTION</b>Developing Project 2 helped me understand how local storage, cloud services, authentication and location-aware features work together in a mobile application. I gained practical experience in integrating Firebase, managing asynchronous data, implementing real-time communication and testing application behaviour beyond a single local session.</p>
+              <p style="font-size:.92rem">SDG connection: <a class="lnk" href="#sdg">SDG 11 — Sustainable Cities and Communities</a></p>
               <div><a aria-disabled="true" class="btn off" data-gh="project2">Repository coming soon</a></div>
             </div>
           </article>
+          <!-- PROJECT 2 — SCREENSHOT GALLERY -->
+          <div class="gh" id="gallery2">
+            <div>
+              <p class="sec">Project 02 · Application Screens</p>
+              <h2 style="margin:0">Inside StayMate — Project 2.</h2>
+            </div>
+            <div class="gc">
+              <button aria-label="Scroll Project 2 screenshots left" data-scroll="-1" data-gallery="shots2">←</button>
+              <button aria-label="Scroll Project 2 screenshots right" data-scroll="1" data-gallery="shots2">→</button>
+            </div>
+          </div>
+          <p class="lead" style="margin-bottom:8px">A closer look at the enhanced interfaces and features developed during Project 2.</p>
+          <!-- EDIT: Add Project 2 screenshots to images/project2/ using these filenames. -->
+          <div aria-label="Project 2 screenshots, swipe or scroll sideways" class="shots" id="shots2" tabindex="0">
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: Home" type="button"><img alt="Project 2 — Home" class="im" loading="lazy" src="images/project2/home.png"/></button><span class="ph">images/project2/home.png</span></div>
+              <figcaption>Home</figcaption>
+            </figure>
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: Login" type="button"><img alt="Project 2 — Login" class="im" loading="lazy" src="images/project2/login.png"/></button><span class="ph">images/project2/login.png</span></div>
+              <figcaption>Login</figcaption>
+            </figure>
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: Rental Details" type="button"><img alt="Project 2 — Rental Details" class="im" loading="lazy" src="images/project2/rental-details.png"/></button><span class="ph">images/project2/rental-details.png</span></div>
+              <figcaption>Rental Details</figcaption>
+            </figure>
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: Map" type="button"><img alt="Project 2 — Map" class="im" loading="lazy" src="images/project2/map.png"/></button><span class="ph">images/project2/map.png</span></div>
+              <figcaption>Map</figcaption>
+            </figure>
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: Wishlist" type="button"><img alt="Project 2 — Wishlist" class="im" loading="lazy" src="images/project2/wishlist.png"/></button><span class="ph">images/project2/wishlist.png</span></div>
+              <figcaption>Wishlist</figcaption>
+            </figure>
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: Managed Listings" type="button"><img alt="Project 2 — Managed Listings" class="im" loading="lazy" src="images/project2/managed-listings.png"/></button><span class="ph">images/project2/managed-listings.png</span></div>
+              <figcaption>Managed Listings</figcaption>
+            </figure>
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: Add Listing" type="button"><img alt="Project 2 — Add Listing" class="im" loading="lazy" src="images/project2/add-listing.png"/></button><span class="ph">images/project2/add-listing.png</span></div>
+              <figcaption>Add Listing</figcaption>
+            </figure>
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: Messages" type="button"><img alt="Project 2 — Messages" class="im" loading="lazy" src="images/project2/messages.png"/></button><span class="ph">images/project2/messages.png</span></div>
+              <figcaption>Messages</figcaption>
+            </figure>
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: Chat" type="button"><img alt="Project 2 — Chat" class="im" loading="lazy" src="images/project2/chat.png"/></button><span class="ph">images/project2/chat.png</span></div>
+              <figcaption>Chat</figcaption>
+            </figure>
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: MyStay" type="button"><img alt="Project 2 — MyStay" class="im" loading="lazy" src="images/project2/my-stay.png"/></button><span class="ph">images/project2/my-stay.png</span></div>
+              <figcaption>MyStay</figcaption>
+            </figure>
+            <figure>
+              <div class="fr"><button aria-label="Enlarge: Profile" type="button"><img alt="Project 2 — Profile" class="im" loading="lazy" src="images/project2/profile.png"/></button><span class="ph">images/project2/profile.png</span></div>
+              <figcaption>Profile</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
       <!-- COURSE REFLECTION -->
@@ -1343,10 +1427,39 @@
             <blockquote>“Every feature built is another opportunity to learn.”</blockquote>
           </div>
           <div>
-            <p>Throughout this course, I developed a stronger understanding of mobile application development, beginning with fundamental user interface components and progressing towards interactive applications, navigation, and persistent data storage.</p>
-            <p>The laboratory activities allowed me to explore individual development concepts, while the StayMate project challenged me to combine these concepts into a practical application that addresses realistic student needs.</p>
-            <p>I also learned the importance of designing applications that are not only functional but also intuitive, visually consistent, and maintainable. Working through development challenges improved my problem-solving skills and encouraged me to approach technical issues more systematically.</p>
-            <p>This learning experience has strengthened my confidence in Android development and motivated me to continue exploring software development beyond the classroom.</p>
+            <p>
+  Throughout this course, I developed a stronger understanding of
+  mobile application development, progressing from basic user
+  interfaces, interaction, Material Design and navigation to
+  persistent data storage, API integration and cloud-based services.
+</p>
+
+<p>
+  Developing StayMate through Project 1 and Project 2 allowed me
+  to apply these concepts to a practical application. I gained
+  hands-on experience in integrating Room Database, Firebase
+  Authentication, Cloud Firestore, location services and real-time
+  messaging.
+</p>
+
+<p>
+  One of the main challenges was managing data across local and
+  cloud storage while ensuring that application features worked
+  consistently. Debugging authentication, location detection and
+  data management issues strengthened my problem-solving skills
+  and taught me the importance of systematic testing and
+  maintainable application architecture.
+</p>
+
+<p>
+  Through StayMate, I also learned how mobile technology can
+  contribute to SDG 11: Sustainable Cities and Communities by
+  improving access to rental information and supporting informed
+  housing decisions among university students. This experience
+  strengthened my confidence in Android development and motivated
+  me to continue building practical and meaningful software
+  solutions.
+</p>
           </div>
         </div>
       </section>
@@ -1371,6 +1484,11 @@
                 <li>Navigation Compose</li>
                 <li>ViewModel</li>
                 <li>State Management</li>
+                <li>API Integration</li>
+                <li>Location Services</li>
+                <li>Map Integration</li>
+                <li>Firebase Authentication</li>
+                <li>Google Sign-In</li>
               </ul>
             </article>
             <article class="sc rv">
@@ -1382,6 +1500,9 @@
                 <li>DAO</li>
                 <li>Repository</li>
                 <li>Android Application Architecture</li>
+                <li>Cloud Firestore</li>
+                <li>Cloud Computing</li>
+                <li>Real-Time Data Synchronisation</li>
               </ul>
             </article>
             <article class="sc rv">
@@ -1390,6 +1511,7 @@
                 <li>Android Studio</li>
                 <li>Git</li>
                 <li>GitHub</li>
+                <li>Firebase Console</li>
               </ul>
             </article>
             <article class="sc rv" style="grid-column:span 2">
@@ -1420,6 +1542,10 @@
             <li><a href="https://developer.android.com/training/data-storage/room" rel="noopener noreferrer" target="_blank"><div><b>Room Database</b><span>Local persistence with entities and DAOs.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
             <li><a href="https://developer.android.com/topic/architecture" rel="noopener noreferrer" target="_blank"><div><b>Android Application Architecture</b><span>Recommended structure and ViewModel.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
             <li><a href="https://docs.github.com/" rel="noopener noreferrer" target="_blank"><div><b>GitHub Documentation</b><span>Version control and repository hosting.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
+            <li><a href="https://firebase.google.com/docs/auth/android/start" rel="noopener noreferrer" target="_blank"><div><b>Firebase Authentication</b><span>Version control and repository hosting.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
+            <li><a href="https://firebase.google.com/docs/firestore" rel="noopener noreferrer" target="_blank"><div><b>Cloud Firestore</b><span>Version control and repository hosting.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
+            <li><a href="https://developer.android.com/develop/sensors-and-location/location" rel="noopener noreferrer" target="_blank"><div><b>Android Location Services</b><span>Version control and repository hosting.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
+            <li><a href="https://developer.android.com/develop/sensors-and-location/sensors/sensors_overview" rel="noopener noreferrer" target="_blank"><div><b>Android Sensors</b><span>Version control and repository hosting.</span></div><span aria-label="opens in a new tab">↗</span></a></li>
           </ul>
           <div class="ai">
             <strong>AI acknowledgement</strong>
@@ -1439,7 +1565,7 @@
             <p>Universiti Kebangsaan Malaysia</p>
             <p>© <span id="yr">2026</span></p>
           </div>
-          <p><a href="#home">Back to top ↑</a>  ·  <a data-gp-f="">GitHub · coming soon</a></p>
+          <p><a href="#home">Back to top ↑</a>  ·  <a data-gp-f="">GitHub · coming soon</a></p>
         </div>
       </div>
     </footer>
@@ -1462,11 +1588,11 @@
         lab4: "https://youtu.be/PGoIoqLJ7HU",
         lab5: "https://youtu.be/RTDEB2_TKps",
         project1: "https://youtu.be/w97rat79MYc",
-        project2: "" // Add Project 2 video when ready.
+        project2: "https://youtu.be/ozA_kT_xCTE"
       },
       repositories: {
         project1: "https://github.com/ainanabihaa/A212411_NurAinaNabiha_Norizal_Project1",
-        project2: "" // Add Project 2 repository when ready.
+        project2: "https://github.com/ainanabihaa/A212411_NurAinaNabiha_Norizal_Project2"
       }
     };
 
@@ -1580,12 +1706,16 @@
     selectAll(".rv").forEach(element => revealObserver.observe(element));
 
     // 8. SCREENSHOT GALLERY AND LIGHTBOX
-    const gallery = document.getElementById("shots");
-    document.getElementById("gp").onclick = () => gallery.scrollBy({ left: -440, behavior: "smooth" });
-    document.getElementById("gn").onclick = () => gallery.scrollBy({ left: 440, behavior: "smooth" });
+    // Each arrow controls only its associated screenshot gallery.
+    selectAll("[data-gallery][data-scroll]").forEach(button => {
+      button.onclick = () => {
+        const gallery = document.getElementById(button.dataset.gallery);
+        gallery.scrollBy({ left: Number(button.dataset.scroll) * 440, behavior: "smooth" });
+      };
+    });
 
     const lightbox = document.getElementById("lbx");
-    const galleryImages = selectAll(".shots img");
+    let galleryImages = [];
     const lightboxImage = document.getElementById("li");
     const lightboxCaption = document.getElementById("lc");
     let currentIndex = 0;
@@ -1605,10 +1735,15 @@
       if (!lightbox.open) lightbox.showModal();
     }
 
-    galleryImages.forEach((img, index) => {
-      img.closest("button").addEventListener("click", event => {
-        opener = event.currentTarget;
-        showScreenshot(index);
+    // Keep lightbox navigation within the selected project gallery.
+    selectAll(".shots").forEach(gallery => {
+      const images = selectAll("img", gallery);
+      images.forEach((img, index) => {
+        img.closest("button").addEventListener("click", event => {
+          galleryImages = images;
+          opener = event.currentTarget;
+          showScreenshot(index);
+        });
       });
     });
     document.getElementById("lx").onclick = () => lightbox.close();
